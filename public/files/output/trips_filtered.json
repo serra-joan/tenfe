@@ -2,591 +2,6 @@
   "R1": [
     {
       "route_id": "51T0001R1",
-      "service_id": "5146D",
-      "trip_id": "5146D25601R1",
-      "trip_headsign": "",
-      "wheelchair_accessible": "1",
-      "block_id": "5146D25601",
-      "shape_id": "51_R1"
-    },
-    {
-      "route_id": "51T0001R1",
-      "service_id": "5146D",
-      "trip_id": "5146D25603R1",
-      "trip_headsign": "",
-      "wheelchair_accessible": "1",
-      "block_id": "5146D25603",
-      "shape_id": "51_R1"
-    },
-    {
-      "route_id": "51T0001R1",
-      "service_id": "5146D",
-      "trip_id": "5146D25607R1",
-      "trip_headsign": "",
-      "wheelchair_accessible": "1",
-      "block_id": "5146D25607",
-      "shape_id": "51_R1"
-    },
-    {
-      "route_id": "51T0001R1",
-      "service_id": "5146D",
-      "trip_id": "5146D25611R1",
-      "trip_headsign": "",
-      "wheelchair_accessible": "1",
-      "block_id": "5146D25611",
-      "shape_id": "51_R1"
-    },
-    {
-      "route_id": "51T0001R1",
-      "service_id": "5146D",
-      "trip_id": "5146D25613R1",
-      "trip_headsign": "",
-      "wheelchair_accessible": "1",
-      "block_id": "5146D25613",
-      "shape_id": "51_R1"
-    },
-    {
-      "route_id": "51T0001R1",
-      "service_id": "5146D",
-      "trip_id": "5146D25615R1",
-      "trip_headsign": "",
-      "wheelchair_accessible": "1",
-      "block_id": "5146D25615",
-      "shape_id": "51_R1"
-    },
-    {
-      "route_id": "51T0001R1",
-      "service_id": "5146D",
-      "trip_id": "5146D25617R1",
-      "trip_headsign": "",
-      "wheelchair_accessible": "1",
-      "block_id": "5146D25617",
-      "shape_id": "51_R1"
-    },
-    {
-      "route_id": "51T0001R1",
-      "service_id": "5146D",
-      "trip_id": "5146D25619R1",
-      "trip_headsign": "",
-      "wheelchair_accessible": "1",
-      "block_id": "5146D25619",
-      "shape_id": "51_R1"
-    },
-    {
-      "route_id": "51T0001R1",
-      "service_id": "5146D",
-      "trip_id": "5146D25621R1",
-      "trip_headsign": "",
-      "wheelchair_accessible": "1",
-      "block_id": "5146D25621",
-      "shape_id": "51_R1"
-    },
-    {
-      "route_id": "51T0001R1",
-      "service_id": "5146D",
-      "trip_id": "5146D25623R1",
-      "trip_headsign": "",
-      "wheelchair_accessible": "1",
-      "block_id": "5146D25623",
-      "shape_id": "51_R1"
-    },
-    {
-      "route_id": "51T0001R1",
-      "service_id": "5146D",
-      "trip_id": "5146D25625R1",
-      "trip_headsign": "",
-      "wheelchair_accessible": "1",
-      "block_id": "5146D25625",
-      "shape_id": "51_R1"
-    },
-    {
-      "route_id": "51T0001R1",
-      "service_id": "5146D",
-      "trip_id": "5146D25627R1",
-      "trip_headsign": "",
-      "wheelchair_accessible": "1",
-      "block_id": "5146D25627",
-      "shape_id": "51_R1"
-    },
-    {
-      "route_id": "51T0001R1",
-      "service_id": "5146D",
-      "trip_id": "5146D25629R1",
-      "trip_headsign": "",
-      "wheelchair_accessible": "1",
-      "block_id": "5146D25629",
-      "shape_id": "51_R1"
-    },
-    {
-      "route_id": "51T0001R1",
-      "service_id": "5146D",
-      "trip_id": "5146D25631R1",
-      "trip_headsign": "",
-      "wheelchair_accessible": "1",
-      "block_id": "5146D25631",
-      "shape_id": "51_R1"
-    },
-    {
-      "route_id": "51T0001R1",
-      "service_id": "5146D",
-      "trip_id": "5146D25633R1",
-      "trip_headsign": "",
-      "wheelchair_accessible": "1",
-      "block_id": "5146D25633",
-      "shape_id": "51_R1"
-    },
-    {
-      "route_id": "51T0001R1",
-      "service_id": "5146D",
-      "trip_id": "5146D25635R1",
-      "trip_headsign": "",
-      "wheelchair_accessible": "1",
-      "block_id": "5146D25635",
-      "shape_id": "51_R1"
-    },
-    {
-      "route_id": "51T0001R1",
-      "service_id": "5146D",
-      "trip_id": "5146D25639R1",
-      "trip_headsign": "",
-      "wheelchair_accessible": "1",
-      "block_id": "5146D25639",
-      "shape_id": "51_R1"
-    },
-    {
-      "route_id": "51T0001R1",
-      "service_id": "5146D",
-      "trip_id": "5146D25643R1",
-      "trip_headsign": "",
-      "wheelchair_accessible": "1",
-      "block_id": "5146D25643",
-      "shape_id": "51_R1"
-    },
-    {
-      "route_id": "51T0001R1",
-      "service_id": "5146D",
-      "trip_id": "5146D25647R1",
-      "trip_headsign": "",
-      "wheelchair_accessible": "1",
-      "block_id": "5146D25647",
-      "shape_id": "51_R1"
-    },
-    {
-      "route_id": "51T0001R1",
-      "service_id": "5146D",
-      "trip_id": "5146D25649R1",
-      "trip_headsign": "",
-      "wheelchair_accessible": "1",
-      "block_id": "5146D25649",
-      "shape_id": "51_R1"
-    },
-    {
-      "route_id": "51T0001R1",
-      "service_id": "5146D",
-      "trip_id": "5146D25651R1",
-      "trip_headsign": "",
-      "wheelchair_accessible": "1",
-      "block_id": "5146D25651",
-      "shape_id": "51_R1"
-    },
-    {
-      "route_id": "51T0001R1",
-      "service_id": "5146D",
-      "trip_id": "5146D25653R1",
-      "trip_headsign": "",
-      "wheelchair_accessible": "1",
-      "block_id": "5146D25653",
-      "shape_id": "51_R1"
-    },
-    {
-      "route_id": "51T0001R1",
-      "service_id": "5146D",
-      "trip_id": "5146D25655R1",
-      "trip_headsign": "",
-      "wheelchair_accessible": "1",
-      "block_id": "5146D25655",
-      "shape_id": "51_R1"
-    },
-    {
-      "route_id": "51T0001R1",
-      "service_id": "5146D",
-      "trip_id": "5146D25659R1",
-      "trip_headsign": "",
-      "wheelchair_accessible": "1",
-      "block_id": "5146D25659",
-      "shape_id": "51_R1"
-    },
-    {
-      "route_id": "51T0001R1",
-      "service_id": "5146D",
-      "trip_id": "5146D25663R1",
-      "trip_headsign": "",
-      "wheelchair_accessible": "1",
-      "block_id": "5146D25663",
-      "shape_id": "51_R1"
-    },
-    {
-      "route_id": "51T0001R1",
-      "service_id": "5146D",
-      "trip_id": "5146D25667R1",
-      "trip_headsign": "",
-      "wheelchair_accessible": "1",
-      "block_id": "5146D25667",
-      "shape_id": "51_R1"
-    },
-    {
-      "route_id": "51T0001R1",
-      "service_id": "5146D",
-      "trip_id": "5146D25671R1",
-      "trip_headsign": "",
-      "wheelchair_accessible": "1",
-      "block_id": "5146D25671",
-      "shape_id": "51_R1"
-    },
-    {
-      "route_id": "51T0001R1",
-      "service_id": "5146D",
-      "trip_id": "5146D25673R1",
-      "trip_headsign": "",
-      "wheelchair_accessible": "1",
-      "block_id": "5146D25673",
-      "shape_id": "51_R1"
-    },
-    {
-      "route_id": "51T0001R1",
-      "service_id": "5146D",
-      "trip_id": "5146D25675R1",
-      "trip_headsign": "",
-      "wheelchair_accessible": "1",
-      "block_id": "5146D25675",
-      "shape_id": "51_R1"
-    },
-    {
-      "route_id": "51T0001R1",
-      "service_id": "5146D",
-      "trip_id": "5146D25677R1",
-      "trip_headsign": "",
-      "wheelchair_accessible": "1",
-      "block_id": "5146D25677",
-      "shape_id": "51_R1"
-    },
-    {
-      "route_id": "51T0001R1",
-      "service_id": "5146D",
-      "trip_id": "5146D25679R1",
-      "trip_headsign": "",
-      "wheelchair_accessible": "1",
-      "block_id": "5146D25679",
-      "shape_id": "51_R1"
-    },
-    {
-      "route_id": "51T0001R1",
-      "service_id": "5146D",
-      "trip_id": "5146D25683R1",
-      "trip_headsign": "",
-      "wheelchair_accessible": "1",
-      "block_id": "5146D25683",
-      "shape_id": "51_R1"
-    },
-    {
-      "route_id": "51T0001R1",
-      "service_id": "5146D",
-      "trip_id": "5146D25685R1",
-      "trip_headsign": "",
-      "wheelchair_accessible": "1",
-      "block_id": "5146D25685",
-      "shape_id": "51_R1"
-    },
-    {
-      "route_id": "51T0001R1",
-      "service_id": "5146D",
-      "trip_id": "5146D25687R1",
-      "trip_headsign": "",
-      "wheelchair_accessible": "1",
-      "block_id": "5146D25687",
-      "shape_id": "51_R1"
-    },
-    {
-      "route_id": "51T0001R1",
-      "service_id": "5146D",
-      "trip_id": "5146D25689R1",
-      "trip_headsign": "",
-      "wheelchair_accessible": "1",
-      "block_id": "5146D25689",
-      "shape_id": "51_R1"
-    },
-    {
-      "route_id": "51T0001R1",
-      "service_id": "5146D",
-      "trip_id": "5146D25691R1",
-      "trip_headsign": "",
-      "wheelchair_accessible": "1",
-      "block_id": "5146D25691",
-      "shape_id": "51_R1"
-    },
-    {
-      "route_id": "51T0001R1",
-      "service_id": "5146D",
-      "trip_id": "5146D25693R1",
-      "trip_headsign": "",
-      "wheelchair_accessible": "1",
-      "block_id": "5146D25693",
-      "shape_id": "51_R1"
-    },
-    {
-      "route_id": "51T0001R1",
-      "service_id": "5146D",
-      "trip_id": "5146D25733R1",
-      "trip_headsign": "",
-      "wheelchair_accessible": "1",
-      "block_id": "5146D25733",
-      "shape_id": "51_R1"
-    },
-    {
-      "route_id": "51T0001R1",
-      "service_id": "5146D",
-      "trip_id": "5146D25735R1",
-      "trip_headsign": "",
-      "wheelchair_accessible": "1",
-      "block_id": "5146D25735",
-      "shape_id": "51_R1"
-    },
-    {
-      "route_id": "51T0001R1",
-      "service_id": "5146D",
-      "trip_id": "5146D25737R1",
-      "trip_headsign": "",
-      "wheelchair_accessible": "1",
-      "block_id": "5146D25737",
-      "shape_id": "51_R1"
-    },
-    {
-      "route_id": "51T0001R1",
-      "service_id": "5146D",
-      "trip_id": "5146D25739R1",
-      "trip_headsign": "",
-      "wheelchair_accessible": "1",
-      "block_id": "5146D25739",
-      "shape_id": "51_R1"
-    },
-    {
-      "route_id": "51T0001R1",
-      "service_id": "5146D",
-      "trip_id": "5146D25741R1",
-      "trip_headsign": "",
-      "wheelchair_accessible": "1",
-      "block_id": "5146D25741",
-      "shape_id": "51_R1"
-    },
-    {
-      "route_id": "51T0001R1",
-      "service_id": "5146D",
-      "trip_id": "5146D25743R1",
-      "trip_headsign": "",
-      "wheelchair_accessible": "1",
-      "block_id": "5146D25743",
-      "shape_id": "51_R1"
-    },
-    {
-      "route_id": "51T0001R1",
-      "service_id": "5146D",
-      "trip_id": "5146D25793R1",
-      "trip_headsign": "",
-      "wheelchair_accessible": "1",
-      "block_id": "5146D25793",
-      "shape_id": "51_R1"
-    },
-    {
-      "route_id": "51T0001R1",
-      "service_id": "5146D",
-      "trip_id": "5146D25795R1",
-      "trip_headsign": "",
-      "wheelchair_accessible": "1",
-      "block_id": "5146D25795",
-      "shape_id": "51_R1"
-    },
-    {
-      "route_id": "51T0001R1",
-      "service_id": "5146D",
-      "trip_id": "5146D25801R1",
-      "trip_headsign": "",
-      "wheelchair_accessible": "1",
-      "block_id": "5146D25801",
-      "shape_id": "51_R1"
-    },
-    {
-      "route_id": "51T0001R1",
-      "service_id": "5146D",
-      "trip_id": "5146D25803R1",
-      "trip_headsign": "",
-      "wheelchair_accessible": "1",
-      "block_id": "5146D25803",
-      "shape_id": "51_R1"
-    },
-    {
-      "route_id": "51T0001R1",
-      "service_id": "5146D",
-      "trip_id": "5146D25805R1",
-      "trip_headsign": "",
-      "wheelchair_accessible": "1",
-      "block_id": "5146D25805",
-      "shape_id": "51_R1"
-    },
-    {
-      "route_id": "51T0001R1",
-      "service_id": "5146D",
-      "trip_id": "5146D25807R1",
-      "trip_headsign": "",
-      "wheelchair_accessible": "1",
-      "block_id": "5146D25807",
-      "shape_id": "51_R1"
-    },
-    {
-      "route_id": "51T0001R1",
-      "service_id": "5146D",
-      "trip_id": "5146D25809R1",
-      "trip_headsign": "",
-      "wheelchair_accessible": "1",
-      "block_id": "5146D25809",
-      "shape_id": "51_R1"
-    },
-    {
-      "route_id": "51T0001R1",
-      "service_id": "5146D",
-      "trip_id": "5146D25811R1",
-      "trip_headsign": "",
-      "wheelchair_accessible": "1",
-      "block_id": "5146D25811",
-      "shape_id": "51_R1"
-    },
-    {
-      "route_id": "51T0001R1",
-      "service_id": "5146D",
-      "trip_id": "5146D25819R1",
-      "trip_headsign": "",
-      "wheelchair_accessible": "1",
-      "block_id": "5146D25819",
-      "shape_id": "51_R1"
-    },
-    {
-      "route_id": "51T0001R1",
-      "service_id": "5146D",
-      "trip_id": "5146D25821R1",
-      "trip_headsign": "",
-      "wheelchair_accessible": "1",
-      "block_id": "5146D25821",
-      "shape_id": "51_R1"
-    },
-    {
-      "route_id": "51T0001R1",
-      "service_id": "5146D",
-      "trip_id": "5146D25823R1",
-      "trip_headsign": "",
-      "wheelchair_accessible": "1",
-      "block_id": "5146D25823",
-      "shape_id": "51_R1"
-    },
-    {
-      "route_id": "51T0001R1",
-      "service_id": "5146D",
-      "trip_id": "5146D25825R1",
-      "trip_headsign": "",
-      "wheelchair_accessible": "1",
-      "block_id": "5146D25825",
-      "shape_id": "51_R1"
-    },
-    {
-      "route_id": "51T0001R1",
-      "service_id": "5146D",
-      "trip_id": "5146D25827R1",
-      "trip_headsign": "",
-      "wheelchair_accessible": "1",
-      "block_id": "5146D25827",
-      "shape_id": "51_R1"
-    },
-    {
-      "route_id": "51T0001R1",
-      "service_id": "5146D",
-      "trip_id": "5146D25829R1",
-      "trip_headsign": "",
-      "wheelchair_accessible": "1",
-      "block_id": "5146D25829",
-      "shape_id": "51_R1"
-    },
-    {
-      "route_id": "51T0001R1",
-      "service_id": "5146D",
-      "trip_id": "5146D25831R1",
-      "trip_headsign": "",
-      "wheelchair_accessible": "1",
-      "block_id": "5146D25831",
-      "shape_id": "51_R1"
-    },
-    {
-      "route_id": "51T0001R1",
-      "service_id": "5146D",
-      "trip_id": "5146D25833R1",
-      "trip_headsign": "",
-      "wheelchair_accessible": "1",
-      "block_id": "5146D25833",
-      "shape_id": "51_R1"
-    },
-    {
-      "route_id": "51T0001R1",
-      "service_id": "5146D",
-      "trip_id": "5146D25835R1",
-      "trip_headsign": "",
-      "wheelchair_accessible": "1",
-      "block_id": "5146D25835",
-      "shape_id": "51_R1"
-    },
-    {
-      "route_id": "51T0001R1",
-      "service_id": "5146D",
-      "trip_id": "5146D25837R1",
-      "trip_headsign": "",
-      "wheelchair_accessible": "1",
-      "block_id": "5146D25837",
-      "shape_id": "51_R1"
-    },
-    {
-      "route_id": "51T0001R1",
-      "service_id": "5146D",
-      "trip_id": "5146D25839R1",
-      "trip_headsign": "",
-      "wheelchair_accessible": "1",
-      "block_id": "5146D25839",
-      "shape_id": "51_R1"
-    },
-    {
-      "route_id": "51T0001R1",
-      "service_id": "5146D",
-      "trip_id": "5146D25843R1",
-      "trip_headsign": "",
-      "wheelchair_accessible": "1",
-      "block_id": "5146D25843",
-      "shape_id": "51_R1"
-    },
-    {
-      "route_id": "51T0001R1",
-      "service_id": "5146D",
-      "trip_id": "5146D25845R1",
-      "trip_headsign": "",
-      "wheelchair_accessible": "1",
-      "block_id": "5146D25845",
-      "shape_id": "51_R1"
-    },
-    {
-      "route_id": "51T0001R1",
-      "service_id": "5146D",
-      "trip_id": "5146D25847R1",
-      "trip_headsign": "",
-      "wheelchair_accessible": "1",
-      "block_id": "5146D25847",
-      "shape_id": "51_R1"
-    },
-    {
-      "route_id": "51T0001R1",
       "service_id": "5147L",
       "trip_id": "5147L25601R1",
       "trip_headsign": "",
@@ -22141,589 +21556,859 @@
       "shape_id": "51_R1"
     },
     {
-      "route_id": "51T0002R1",
-      "service_id": "5146D",
-      "trip_id": "5146D25600R1",
+      "route_id": "51T0001R1",
+      "service_id": "5176M",
+      "trip_id": "5176M25601R1",
       "trip_headsign": "",
       "wheelchair_accessible": "1",
-      "block_id": "5146D25600",
-      "shape_id": "51_R1_INV"
+      "block_id": "5176M25601",
+      "shape_id": "51_R1"
     },
     {
-      "route_id": "51T0002R1",
-      "service_id": "5146D",
-      "trip_id": "5146D25602R1",
+      "route_id": "51T0001R1",
+      "service_id": "5176M",
+      "trip_id": "5176M25603R1",
       "trip_headsign": "",
       "wheelchair_accessible": "1",
-      "block_id": "5146D25602",
-      "shape_id": "51_R1_INV"
+      "block_id": "5176M25603",
+      "shape_id": "51_R1"
     },
     {
-      "route_id": "51T0002R1",
-      "service_id": "5146D",
-      "trip_id": "5146D25604R1",
+      "route_id": "51T0001R1",
+      "service_id": "5176M",
+      "trip_id": "5176M25605R1",
       "trip_headsign": "",
       "wheelchair_accessible": "1",
-      "block_id": "5146D25604",
-      "shape_id": "51_R1_INV"
+      "block_id": "5176M25605",
+      "shape_id": "51_R1"
     },
     {
-      "route_id": "51T0002R1",
-      "service_id": "5146D",
-      "trip_id": "5146D25606R1",
+      "route_id": "51T0001R1",
+      "service_id": "5176M",
+      "trip_id": "5176M25607R1",
       "trip_headsign": "",
       "wheelchair_accessible": "1",
-      "block_id": "5146D25606",
-      "shape_id": "51_R1_INV"
+      "block_id": "5176M25607",
+      "shape_id": "51_R1"
     },
     {
-      "route_id": "51T0002R1",
-      "service_id": "5146D",
-      "trip_id": "5146D25608R1",
+      "route_id": "51T0001R1",
+      "service_id": "5176M",
+      "trip_id": "5176M25609R1",
       "trip_headsign": "",
       "wheelchair_accessible": "1",
-      "block_id": "5146D25608",
-      "shape_id": "51_R1_INV"
+      "block_id": "5176M25609",
+      "shape_id": "51_R1"
     },
     {
-      "route_id": "51T0002R1",
-      "service_id": "5146D",
-      "trip_id": "5146D25612R1",
+      "route_id": "51T0001R1",
+      "service_id": "5176M",
+      "trip_id": "5176M25611R1",
       "trip_headsign": "",
       "wheelchair_accessible": "1",
-      "block_id": "5146D25612",
-      "shape_id": "51_R1_INV"
+      "block_id": "5176M25611",
+      "shape_id": "51_R1"
     },
     {
-      "route_id": "51T0002R1",
-      "service_id": "5146D",
-      "trip_id": "5146D25616R1",
+      "route_id": "51T0001R1",
+      "service_id": "5176M",
+      "trip_id": "5176M25613R1",
       "trip_headsign": "",
       "wheelchair_accessible": "1",
-      "block_id": "5146D25616",
-      "shape_id": "51_R1_INV"
+      "block_id": "5176M25613",
+      "shape_id": "51_R1"
     },
     {
-      "route_id": "51T0002R1",
-      "service_id": "5146D",
-      "trip_id": "5146D25620R1",
+      "route_id": "51T0001R1",
+      "service_id": "5176M",
+      "trip_id": "5176M25615R1",
       "trip_headsign": "",
       "wheelchair_accessible": "1",
-      "block_id": "5146D25620",
-      "shape_id": "51_R1_INV"
+      "block_id": "5176M25615",
+      "shape_id": "51_R1"
     },
     {
-      "route_id": "51T0002R1",
-      "service_id": "5146D",
-      "trip_id": "5146D25624R1",
+      "route_id": "51T0001R1",
+      "service_id": "5176M",
+      "trip_id": "5176M25617R1",
       "trip_headsign": "",
       "wheelchair_accessible": "1",
-      "block_id": "5146D25624",
-      "shape_id": "51_R1_INV"
+      "block_id": "5176M25617",
+      "shape_id": "51_R1"
     },
     {
-      "route_id": "51T0002R1",
-      "service_id": "5146D",
-      "trip_id": "5146D25628R1",
+      "route_id": "51T0001R1",
+      "service_id": "5176M",
+      "trip_id": "5176M25619R1",
       "trip_headsign": "",
       "wheelchair_accessible": "1",
-      "block_id": "5146D25628",
-      "shape_id": "51_R1_INV"
+      "block_id": "5176M25619",
+      "shape_id": "51_R1"
     },
     {
-      "route_id": "51T0002R1",
-      "service_id": "5146D",
-      "trip_id": "5146D25630R1",
+      "route_id": "51T0001R1",
+      "service_id": "5176M",
+      "trip_id": "5176M25621R1",
       "trip_headsign": "",
       "wheelchair_accessible": "1",
-      "block_id": "5146D25630",
-      "shape_id": "51_R1_INV"
+      "block_id": "5176M25621",
+      "shape_id": "51_R1"
     },
     {
-      "route_id": "51T0002R1",
-      "service_id": "5146D",
-      "trip_id": "5146D25632R1",
+      "route_id": "51T0001R1",
+      "service_id": "5176M",
+      "trip_id": "5176M25623R1",
       "trip_headsign": "",
       "wheelchair_accessible": "1",
-      "block_id": "5146D25632",
-      "shape_id": "51_R1_INV"
+      "block_id": "5176M25623",
+      "shape_id": "51_R1"
     },
     {
-      "route_id": "51T0002R1",
-      "service_id": "5146D",
-      "trip_id": "5146D25634R1",
+      "route_id": "51T0001R1",
+      "service_id": "5176M",
+      "trip_id": "5176M25625R1",
       "trip_headsign": "",
       "wheelchair_accessible": "1",
-      "block_id": "5146D25634",
-      "shape_id": "51_R1_INV"
+      "block_id": "5176M25625",
+      "shape_id": "51_R1"
     },
     {
-      "route_id": "51T0002R1",
-      "service_id": "5146D",
-      "trip_id": "5146D25636R1",
+      "route_id": "51T0001R1",
+      "service_id": "5176M",
+      "trip_id": "5176M25627R1",
       "trip_headsign": "",
       "wheelchair_accessible": "1",
-      "block_id": "5146D25636",
-      "shape_id": "51_R1_INV"
+      "block_id": "5176M25627",
+      "shape_id": "51_R1"
     },
     {
-      "route_id": "51T0002R1",
-      "service_id": "5146D",
-      "trip_id": "5146D25638R1",
+      "route_id": "51T0001R1",
+      "service_id": "5176M",
+      "trip_id": "5176M25629R1",
       "trip_headsign": "",
       "wheelchair_accessible": "1",
-      "block_id": "5146D25638",
-      "shape_id": "51_R1_INV"
+      "block_id": "5176M25629",
+      "shape_id": "51_R1"
     },
     {
-      "route_id": "51T0002R1",
-      "service_id": "5146D",
-      "trip_id": "5146D25640R1",
+      "route_id": "51T0001R1",
+      "service_id": "5176M",
+      "trip_id": "5176M25631R1",
       "trip_headsign": "",
       "wheelchair_accessible": "1",
-      "block_id": "5146D25640",
-      "shape_id": "51_R1_INV"
+      "block_id": "5176M25631",
+      "shape_id": "51_R1"
     },
     {
-      "route_id": "51T0002R1",
-      "service_id": "5146D",
-      "trip_id": "5146D25642R1",
+      "route_id": "51T0001R1",
+      "service_id": "5176M",
+      "trip_id": "5176M25633R1",
       "trip_headsign": "",
       "wheelchair_accessible": "1",
-      "block_id": "5146D25642",
-      "shape_id": "51_R1_INV"
+      "block_id": "5176M25633",
+      "shape_id": "51_R1"
     },
     {
-      "route_id": "51T0002R1",
-      "service_id": "5146D",
-      "trip_id": "5146D25644R1",
+      "route_id": "51T0001R1",
+      "service_id": "5176M",
+      "trip_id": "5176M25635R1",
       "trip_headsign": "",
       "wheelchair_accessible": "1",
-      "block_id": "5146D25644",
-      "shape_id": "51_R1_INV"
+      "block_id": "5176M25635",
+      "shape_id": "51_R1"
     },
     {
-      "route_id": "51T0002R1",
-      "service_id": "5146D",
-      "trip_id": "5146D25646R1",
+      "route_id": "51T0001R1",
+      "service_id": "5176M",
+      "trip_id": "5176M25637R1",
       "trip_headsign": "",
       "wheelchair_accessible": "1",
-      "block_id": "5146D25646",
-      "shape_id": "51_R1_INV"
+      "block_id": "5176M25637",
+      "shape_id": "51_R1"
     },
     {
-      "route_id": "51T0002R1",
-      "service_id": "5146D",
-      "trip_id": "5146D25648R1",
+      "route_id": "51T0001R1",
+      "service_id": "5176M",
+      "trip_id": "5176M25639R1",
       "trip_headsign": "",
       "wheelchair_accessible": "1",
-      "block_id": "5146D25648",
-      "shape_id": "51_R1_INV"
+      "block_id": "5176M25639",
+      "shape_id": "51_R1"
     },
     {
-      "route_id": "51T0002R1",
-      "service_id": "5146D",
-      "trip_id": "5146D25650R1",
+      "route_id": "51T0001R1",
+      "service_id": "5176M",
+      "trip_id": "5176M25641R1",
       "trip_headsign": "",
       "wheelchair_accessible": "1",
-      "block_id": "5146D25650",
-      "shape_id": "51_R1_INV"
+      "block_id": "5176M25641",
+      "shape_id": "51_R1"
     },
     {
-      "route_id": "51T0002R1",
-      "service_id": "5146D",
-      "trip_id": "5146D25652R1",
+      "route_id": "51T0001R1",
+      "service_id": "5176M",
+      "trip_id": "5176M25643R1",
       "trip_headsign": "",
       "wheelchair_accessible": "1",
-      "block_id": "5146D25652",
-      "shape_id": "51_R1_INV"
+      "block_id": "5176M25643",
+      "shape_id": "51_R1"
     },
     {
-      "route_id": "51T0002R1",
-      "service_id": "5146D",
-      "trip_id": "5146D25656R1",
+      "route_id": "51T0001R1",
+      "service_id": "5176M",
+      "trip_id": "5176M25645R1",
       "trip_headsign": "",
       "wheelchair_accessible": "1",
-      "block_id": "5146D25656",
-      "shape_id": "51_R1_INV"
+      "block_id": "5176M25645",
+      "shape_id": "51_R1"
     },
     {
-      "route_id": "51T0002R1",
-      "service_id": "5146D",
-      "trip_id": "5146D25660R1",
+      "route_id": "51T0001R1",
+      "service_id": "5176M",
+      "trip_id": "5176M25647R1",
       "trip_headsign": "",
       "wheelchair_accessible": "1",
-      "block_id": "5146D25660",
-      "shape_id": "51_R1_INV"
+      "block_id": "5176M25647",
+      "shape_id": "51_R1"
     },
     {
-      "route_id": "51T0002R1",
-      "service_id": "5146D",
-      "trip_id": "5146D25664R1",
+      "route_id": "51T0001R1",
+      "service_id": "5176M",
+      "trip_id": "5176M25649R1",
       "trip_headsign": "",
       "wheelchair_accessible": "1",
-      "block_id": "5146D25664",
-      "shape_id": "51_R1_INV"
+      "block_id": "5176M25649",
+      "shape_id": "51_R1"
     },
     {
-      "route_id": "51T0002R1",
-      "service_id": "5146D",
-      "trip_id": "5146D25666R1",
+      "route_id": "51T0001R1",
+      "service_id": "5176M",
+      "trip_id": "5176M25651R1",
       "trip_headsign": "",
       "wheelchair_accessible": "1",
-      "block_id": "5146D25666",
-      "shape_id": "51_R1_INV"
+      "block_id": "5176M25651",
+      "shape_id": "51_R1"
     },
     {
-      "route_id": "51T0002R1",
-      "service_id": "5146D",
-      "trip_id": "5146D25668R1",
+      "route_id": "51T0001R1",
+      "service_id": "5176M",
+      "trip_id": "5176M25653R1",
       "trip_headsign": "",
       "wheelchair_accessible": "1",
-      "block_id": "5146D25668",
-      "shape_id": "51_R1_INV"
+      "block_id": "5176M25653",
+      "shape_id": "51_R1"
     },
     {
-      "route_id": "51T0002R1",
-      "service_id": "5146D",
-      "trip_id": "5146D25670R1",
+      "route_id": "51T0001R1",
+      "service_id": "5176M",
+      "trip_id": "5176M25655R1",
       "trip_headsign": "",
       "wheelchair_accessible": "1",
-      "block_id": "5146D25670",
-      "shape_id": "51_R1_INV"
+      "block_id": "5176M25655",
+      "shape_id": "51_R1"
     },
     {
-      "route_id": "51T0002R1",
-      "service_id": "5146D",
-      "trip_id": "5146D25672R1",
+      "route_id": "51T0001R1",
+      "service_id": "5176M",
+      "trip_id": "5176M25657R1",
       "trip_headsign": "",
       "wheelchair_accessible": "1",
-      "block_id": "5146D25672",
-      "shape_id": "51_R1_INV"
+      "block_id": "5176M25657",
+      "shape_id": "51_R1"
     },
     {
-      "route_id": "51T0002R1",
-      "service_id": "5146D",
-      "trip_id": "5146D25676R1",
+      "route_id": "51T0001R1",
+      "service_id": "5176M",
+      "trip_id": "5176M25659R1",
       "trip_headsign": "",
       "wheelchair_accessible": "1",
-      "block_id": "5146D25676",
-      "shape_id": "51_R1_INV"
+      "block_id": "5176M25659",
+      "shape_id": "51_R1"
     },
     {
-      "route_id": "51T0002R1",
-      "service_id": "5146D",
-      "trip_id": "5146D25680R1",
+      "route_id": "51T0001R1",
+      "service_id": "5176M",
+      "trip_id": "5176M25661R1",
       "trip_headsign": "",
       "wheelchair_accessible": "1",
-      "block_id": "5146D25680",
-      "shape_id": "51_R1_INV"
+      "block_id": "5176M25661",
+      "shape_id": "51_R1"
     },
     {
-      "route_id": "51T0002R1",
-      "service_id": "5146D",
-      "trip_id": "5146D25684R1",
+      "route_id": "51T0001R1",
+      "service_id": "5176M",
+      "trip_id": "5176M25663R1",
       "trip_headsign": "",
       "wheelchair_accessible": "1",
-      "block_id": "5146D25684",
-      "shape_id": "51_R1_INV"
+      "block_id": "5176M25663",
+      "shape_id": "51_R1"
     },
     {
-      "route_id": "51T0002R1",
-      "service_id": "5146D",
-      "trip_id": "5146D25688R1",
+      "route_id": "51T0001R1",
+      "service_id": "5176M",
+      "trip_id": "5176M25665R1",
       "trip_headsign": "",
       "wheelchair_accessible": "1",
-      "block_id": "5146D25688",
-      "shape_id": "51_R1_INV"
+      "block_id": "5176M25665",
+      "shape_id": "51_R1"
     },
     {
-      "route_id": "51T0002R1",
-      "service_id": "5146D",
-      "trip_id": "5146D25692R1",
+      "route_id": "51T0001R1",
+      "service_id": "5176M",
+      "trip_id": "5176M25667R1",
       "trip_headsign": "",
       "wheelchair_accessible": "1",
-      "block_id": "5146D25692",
-      "shape_id": "51_R1_INV"
+      "block_id": "5176M25667",
+      "shape_id": "51_R1"
     },
     {
-      "route_id": "51T0002R1",
-      "service_id": "5146D",
-      "trip_id": "5146D25694R1",
+      "route_id": "51T0001R1",
+      "service_id": "5176M",
+      "trip_id": "5176M25669R1",
       "trip_headsign": "",
       "wheelchair_accessible": "1",
-      "block_id": "5146D25694",
-      "shape_id": "51_R1_INV"
+      "block_id": "5176M25669",
+      "shape_id": "51_R1"
     },
     {
-      "route_id": "51T0002R1",
-      "service_id": "5146D",
-      "trip_id": "5146D25696R1",
+      "route_id": "51T0001R1",
+      "service_id": "5176M",
+      "trip_id": "5176M25671R1",
       "trip_headsign": "",
       "wheelchair_accessible": "1",
-      "block_id": "5146D25696",
-      "shape_id": "51_R1_INV"
+      "block_id": "5176M25671",
+      "shape_id": "51_R1"
     },
     {
-      "route_id": "51T0002R1",
-      "service_id": "5146D",
-      "trip_id": "5146D25702R1",
+      "route_id": "51T0001R1",
+      "service_id": "5176M",
+      "trip_id": "5176M25673R1",
       "trip_headsign": "",
       "wheelchair_accessible": "1",
-      "block_id": "5146D25702",
-      "shape_id": "51_R1_INV"
+      "block_id": "5176M25673",
+      "shape_id": "51_R1"
     },
     {
-      "route_id": "51T0002R1",
-      "service_id": "5146D",
-      "trip_id": "5146D25714R1",
+      "route_id": "51T0001R1",
+      "service_id": "5176M",
+      "trip_id": "5176M25675R1",
       "trip_headsign": "",
       "wheelchair_accessible": "1",
-      "block_id": "5146D25714",
-      "shape_id": "51_R1_INV"
+      "block_id": "5176M25675",
+      "shape_id": "51_R1"
     },
     {
-      "route_id": "51T0002R1",
-      "service_id": "5146D",
-      "trip_id": "5146D25718R1",
+      "route_id": "51T0001R1",
+      "service_id": "5176M",
+      "trip_id": "5176M25677R1",
       "trip_headsign": "",
       "wheelchair_accessible": "1",
-      "block_id": "5146D25718",
-      "shape_id": "51_R1_INV"
+      "block_id": "5176M25677",
+      "shape_id": "51_R1"
     },
     {
-      "route_id": "51T0002R1",
-      "service_id": "5146D",
-      "trip_id": "5146D25724R1",
+      "route_id": "51T0001R1",
+      "service_id": "5176M",
+      "trip_id": "5176M25679R1",
       "trip_headsign": "",
       "wheelchair_accessible": "1",
-      "block_id": "5146D25724",
-      "shape_id": "51_R1_INV"
+      "block_id": "5176M25679",
+      "shape_id": "51_R1"
     },
     {
-      "route_id": "51T0002R1",
-      "service_id": "5146D",
-      "trip_id": "5146D25726R1",
+      "route_id": "51T0001R1",
+      "service_id": "5176M",
+      "trip_id": "5176M25681R1",
       "trip_headsign": "",
       "wheelchair_accessible": "1",
-      "block_id": "5146D25726",
-      "shape_id": "51_R1_INV"
+      "block_id": "5176M25681",
+      "shape_id": "51_R1"
     },
     {
-      "route_id": "51T0002R1",
-      "service_id": "5146D",
-      "trip_id": "5146D25728R1",
+      "route_id": "51T0001R1",
+      "service_id": "5176M",
+      "trip_id": "5176M25683R1",
       "trip_headsign": "",
       "wheelchair_accessible": "1",
-      "block_id": "5146D25728",
-      "shape_id": "51_R1_INV"
+      "block_id": "5176M25683",
+      "shape_id": "51_R1"
     },
     {
-      "route_id": "51T0002R1",
-      "service_id": "5146D",
-      "trip_id": "5146D25730R1",
+      "route_id": "51T0001R1",
+      "service_id": "5176M",
+      "trip_id": "5176M25685R1",
       "trip_headsign": "",
       "wheelchair_accessible": "1",
-      "block_id": "5146D25730",
-      "shape_id": "51_R1_INV"
+      "block_id": "5176M25685",
+      "shape_id": "51_R1"
     },
     {
-      "route_id": "51T0002R1",
-      "service_id": "5146D",
-      "trip_id": "5146D25732R1",
+      "route_id": "51T0001R1",
+      "service_id": "5176M",
+      "trip_id": "5176M25687R1",
       "trip_headsign": "",
       "wheelchair_accessible": "1",
-      "block_id": "5146D25732",
-      "shape_id": "51_R1_INV"
+      "block_id": "5176M25687",
+      "shape_id": "51_R1"
     },
     {
-      "route_id": "51T0002R1",
-      "service_id": "5146D",
-      "trip_id": "5146D25734R1",
+      "route_id": "51T0001R1",
+      "service_id": "5176M",
+      "trip_id": "5176M25689R1",
       "trip_headsign": "",
       "wheelchair_accessible": "1",
-      "block_id": "5146D25734",
-      "shape_id": "51_R1_INV"
+      "block_id": "5176M25689",
+      "shape_id": "51_R1"
     },
     {
-      "route_id": "51T0002R1",
-      "service_id": "5146D",
-      "trip_id": "5146D25736R1",
+      "route_id": "51T0001R1",
+      "service_id": "5176M",
+      "trip_id": "5176M25691R1",
       "trip_headsign": "",
       "wheelchair_accessible": "1",
-      "block_id": "5146D25736",
-      "shape_id": "51_R1_INV"
+      "block_id": "5176M25691",
+      "shape_id": "51_R1"
     },
     {
-      "route_id": "51T0002R1",
-      "service_id": "5146D",
-      "trip_id": "5146D25738R1",
+      "route_id": "51T0001R1",
+      "service_id": "5176M",
+      "trip_id": "5176M25693R1",
       "trip_headsign": "",
       "wheelchair_accessible": "1",
-      "block_id": "5146D25738",
-      "shape_id": "51_R1_INV"
+      "block_id": "5176M25693",
+      "shape_id": "51_R1"
     },
     {
-      "route_id": "51T0002R1",
-      "service_id": "5146D",
-      "trip_id": "5146D25740R1",
+      "route_id": "51T0001R1",
+      "service_id": "5176M",
+      "trip_id": "5176M25701R1",
       "trip_headsign": "",
       "wheelchair_accessible": "1",
-      "block_id": "5146D25740",
-      "shape_id": "51_R1_INV"
+      "block_id": "5176M25701",
+      "shape_id": "51_R1"
     },
     {
-      "route_id": "51T0002R1",
-      "service_id": "5146D",
-      "trip_id": "5146D25806R1",
+      "route_id": "51T0001R1",
+      "service_id": "5176M",
+      "trip_id": "5176M25703R1",
       "trip_headsign": "",
       "wheelchair_accessible": "1",
-      "block_id": "5146D25806",
-      "shape_id": "51_R1_INV"
+      "block_id": "5176M25703",
+      "shape_id": "51_R1"
     },
     {
-      "route_id": "51T0002R1",
-      "service_id": "5146D",
-      "trip_id": "5146D25808R1",
+      "route_id": "51T0001R1",
+      "service_id": "5176M",
+      "trip_id": "5176M25705R1",
       "trip_headsign": "",
       "wheelchair_accessible": "1",
-      "block_id": "5146D25808",
-      "shape_id": "51_R1_INV"
+      "block_id": "5176M25705",
+      "shape_id": "51_R1"
     },
     {
-      "route_id": "51T0002R1",
-      "service_id": "5146D",
-      "trip_id": "5146D25820R1",
+      "route_id": "51T0001R1",
+      "service_id": "5176M",
+      "trip_id": "5176M25707R1",
       "trip_headsign": "",
       "wheelchair_accessible": "1",
-      "block_id": "5146D25820",
-      "shape_id": "51_R1_INV"
+      "block_id": "5176M25707",
+      "shape_id": "51_R1"
     },
     {
-      "route_id": "51T0002R1",
-      "service_id": "5146D",
-      "trip_id": "5146D25822R1",
+      "route_id": "51T0001R1",
+      "service_id": "5176M",
+      "trip_id": "5176M25709R1",
       "trip_headsign": "",
       "wheelchair_accessible": "1",
-      "block_id": "5146D25822",
-      "shape_id": "51_R1_INV"
+      "block_id": "5176M25709",
+      "shape_id": "51_R1"
     },
     {
-      "route_id": "51T0002R1",
-      "service_id": "5146D",
-      "trip_id": "5146D25824R1",
+      "route_id": "51T0001R1",
+      "service_id": "5176M",
+      "trip_id": "5176M25711R1",
       "trip_headsign": "",
       "wheelchair_accessible": "1",
-      "block_id": "5146D25824",
-      "shape_id": "51_R1_INV"
+      "block_id": "5176M25711",
+      "shape_id": "51_R1"
     },
     {
-      "route_id": "51T0002R1",
-      "service_id": "5146D",
-      "trip_id": "5146D25826R1",
+      "route_id": "51T0001R1",
+      "service_id": "5176M",
+      "trip_id": "5176M25713R1",
       "trip_headsign": "",
       "wheelchair_accessible": "1",
-      "block_id": "5146D25826",
-      "shape_id": "51_R1_INV"
+      "block_id": "5176M25713",
+      "shape_id": "51_R1"
     },
     {
-      "route_id": "51T0002R1",
-      "service_id": "5146D",
-      "trip_id": "5146D25828R1",
+      "route_id": "51T0001R1",
+      "service_id": "5176M",
+      "trip_id": "5176M25715R1",
       "trip_headsign": "",
       "wheelchair_accessible": "1",
-      "block_id": "5146D25828",
-      "shape_id": "51_R1_INV"
+      "block_id": "5176M25715",
+      "shape_id": "51_R1"
     },
     {
-      "route_id": "51T0002R1",
-      "service_id": "5146D",
-      "trip_id": "5146D25830R1",
+      "route_id": "51T0001R1",
+      "service_id": "5176M",
+      "trip_id": "5176M25717R1",
       "trip_headsign": "",
       "wheelchair_accessible": "1",
-      "block_id": "5146D25830",
-      "shape_id": "51_R1_INV"
+      "block_id": "5176M25717",
+      "shape_id": "51_R1"
     },
     {
-      "route_id": "51T0002R1",
-      "service_id": "5146D",
-      "trip_id": "5146D25832R1",
+      "route_id": "51T0001R1",
+      "service_id": "5176M",
+      "trip_id": "5176M25719R1",
       "trip_headsign": "",
       "wheelchair_accessible": "1",
-      "block_id": "5146D25832",
-      "shape_id": "51_R1_INV"
+      "block_id": "5176M25719",
+      "shape_id": "51_R1"
     },
     {
-      "route_id": "51T0002R1",
-      "service_id": "5146D",
-      "trip_id": "5146D25834R1",
+      "route_id": "51T0001R1",
+      "service_id": "5176M",
+      "trip_id": "5176M25721R1",
       "trip_headsign": "",
       "wheelchair_accessible": "1",
-      "block_id": "5146D25834",
-      "shape_id": "51_R1_INV"
+      "block_id": "5176M25721",
+      "shape_id": "51_R1"
     },
     {
-      "route_id": "51T0002R1",
-      "service_id": "5146D",
-      "trip_id": "5146D25836R1",
+      "route_id": "51T0001R1",
+      "service_id": "5176M",
+      "trip_id": "5176M25723R1",
       "trip_headsign": "",
       "wheelchair_accessible": "1",
-      "block_id": "5146D25836",
-      "shape_id": "51_R1_INV"
+      "block_id": "5176M25723",
+      "shape_id": "51_R1"
     },
     {
-      "route_id": "51T0002R1",
-      "service_id": "5146D",
-      "trip_id": "5146D25838R1",
+      "route_id": "51T0001R1",
+      "service_id": "5176M",
+      "trip_id": "5176M25725R1",
       "trip_headsign": "",
       "wheelchair_accessible": "1",
-      "block_id": "5146D25838",
-      "shape_id": "51_R1_INV"
+      "block_id": "5176M25725",
+      "shape_id": "51_R1"
     },
     {
-      "route_id": "51T0002R1",
-      "service_id": "5146D",
-      "trip_id": "5146D25840R1",
+      "route_id": "51T0001R1",
+      "service_id": "5176M",
+      "trip_id": "5176M25727R1",
       "trip_headsign": "",
       "wheelchair_accessible": "1",
-      "block_id": "5146D25840",
-      "shape_id": "51_R1_INV"
+      "block_id": "5176M25727",
+      "shape_id": "51_R1"
     },
     {
-      "route_id": "51T0002R1",
-      "service_id": "5146D",
-      "trip_id": "5146D25842R1",
+      "route_id": "51T0001R1",
+      "service_id": "5176M",
+      "trip_id": "5176M25729R1",
       "trip_headsign": "",
       "wheelchair_accessible": "1",
-      "block_id": "5146D25842",
-      "shape_id": "51_R1_INV"
+      "block_id": "5176M25729",
+      "shape_id": "51_R1"
     },
     {
-      "route_id": "51T0002R1",
-      "service_id": "5146D",
-      "trip_id": "5146D25844R1",
+      "route_id": "51T0001R1",
+      "service_id": "5176M",
+      "trip_id": "5176M25731R1",
       "trip_headsign": "",
       "wheelchair_accessible": "1",
-      "block_id": "5146D25844",
-      "shape_id": "51_R1_INV"
+      "block_id": "5176M25731",
+      "shape_id": "51_R1"
     },
     {
-      "route_id": "51T0002R1",
-      "service_id": "5146D",
-      "trip_id": "5146D25846R1",
+      "route_id": "51T0001R1",
+      "service_id": "5176M",
+      "trip_id": "5176M25733R1",
       "trip_headsign": "",
       "wheelchair_accessible": "1",
-      "block_id": "5146D25846",
-      "shape_id": "51_R1_INV"
+      "block_id": "5176M25733",
+      "shape_id": "51_R1"
     },
     {
-      "route_id": "51T0002R1",
-      "service_id": "5146D",
-      "trip_id": "5146D25848R1",
+      "route_id": "51T0001R1",
+      "service_id": "5176M",
+      "trip_id": "5176M25735R1",
       "trip_headsign": "",
       "wheelchair_accessible": "1",
-      "block_id": "5146D25848",
-      "shape_id": "51_R1_INV"
+      "block_id": "5176M25735",
+      "shape_id": "51_R1"
+    },
+    {
+      "route_id": "51T0001R1",
+      "service_id": "5176M",
+      "trip_id": "5176M25737R1",
+      "trip_headsign": "",
+      "wheelchair_accessible": "1",
+      "block_id": "5176M25737",
+      "shape_id": "51_R1"
+    },
+    {
+      "route_id": "51T0001R1",
+      "service_id": "5176M",
+      "trip_id": "5176M25739R1",
+      "trip_headsign": "",
+      "wheelchair_accessible": "1",
+      "block_id": "5176M25739",
+      "shape_id": "51_R1"
+    },
+    {
+      "route_id": "51T0001R1",
+      "service_id": "5176M",
+      "trip_id": "5176M25741R1",
+      "trip_headsign": "",
+      "wheelchair_accessible": "1",
+      "block_id": "5176M25741",
+      "shape_id": "51_R1"
+    },
+    {
+      "route_id": "51T0001R1",
+      "service_id": "5176M",
+      "trip_id": "5176M25743R1",
+      "trip_headsign": "",
+      "wheelchair_accessible": "1",
+      "block_id": "5176M25743",
+      "shape_id": "51_R1"
+    },
+    {
+      "route_id": "51T0001R1",
+      "service_id": "5176M",
+      "trip_id": "5176M25745R1",
+      "trip_headsign": "",
+      "wheelchair_accessible": "1",
+      "block_id": "5176M25745",
+      "shape_id": "51_R1"
+    },
+    {
+      "route_id": "51T0001R1",
+      "service_id": "5176M",
+      "trip_id": "5176M25747R1",
+      "trip_headsign": "",
+      "wheelchair_accessible": "1",
+      "block_id": "5176M25747",
+      "shape_id": "51_R1"
+    },
+    {
+      "route_id": "51T0001R1",
+      "service_id": "5176M",
+      "trip_id": "5176M25749R1",
+      "trip_headsign": "",
+      "wheelchair_accessible": "1",
+      "block_id": "5176M25749",
+      "shape_id": "51_R1"
+    },
+    {
+      "route_id": "51T0001R1",
+      "service_id": "5176M",
+      "trip_id": "5176M25751R1",
+      "trip_headsign": "",
+      "wheelchair_accessible": "1",
+      "block_id": "5176M25751",
+      "shape_id": "51_R1"
+    },
+    {
+      "route_id": "51T0001R1",
+      "service_id": "5176M",
+      "trip_id": "5176M25753R1",
+      "trip_headsign": "",
+      "wheelchair_accessible": "1",
+      "block_id": "5176M25753",
+      "shape_id": "51_R1"
+    },
+    {
+      "route_id": "51T0001R1",
+      "service_id": "5176M",
+      "trip_id": "5176M25755R1",
+      "trip_headsign": "",
+      "wheelchair_accessible": "1",
+      "block_id": "5176M25755",
+      "shape_id": "51_R1"
+    },
+    {
+      "route_id": "51T0001R1",
+      "service_id": "5176M",
+      "trip_id": "5176M25757R1",
+      "trip_headsign": "",
+      "wheelchair_accessible": "1",
+      "block_id": "5176M25757",
+      "shape_id": "51_R1"
+    },
+    {
+      "route_id": "51T0001R1",
+      "service_id": "5176M",
+      "trip_id": "5176M25759R1",
+      "trip_headsign": "",
+      "wheelchair_accessible": "1",
+      "block_id": "5176M25759",
+      "shape_id": "51_R1"
+    },
+    {
+      "route_id": "51T0001R1",
+      "service_id": "5176M",
+      "trip_id": "5176M25761R1",
+      "trip_headsign": "",
+      "wheelchair_accessible": "1",
+      "block_id": "5176M25761",
+      "shape_id": "51_R1"
+    },
+    {
+      "route_id": "51T0001R1",
+      "service_id": "5176M",
+      "trip_id": "5176M25763R1",
+      "trip_headsign": "",
+      "wheelchair_accessible": "1",
+      "block_id": "5176M25763",
+      "shape_id": "51_R1"
+    },
+    {
+      "route_id": "51T0001R1",
+      "service_id": "5176M",
+      "trip_id": "5176M25765R1",
+      "trip_headsign": "",
+      "wheelchair_accessible": "1",
+      "block_id": "5176M25765",
+      "shape_id": "51_R1"
+    },
+    {
+      "route_id": "51T0001R1",
+      "service_id": "5176M",
+      "trip_id": "5176M25767R1",
+      "trip_headsign": "",
+      "wheelchair_accessible": "1",
+      "block_id": "5176M25767",
+      "shape_id": "51_R1"
+    },
+    {
+      "route_id": "51T0001R1",
+      "service_id": "5176M",
+      "trip_id": "5176M25769R1",
+      "trip_headsign": "",
+      "wheelchair_accessible": "1",
+      "block_id": "5176M25769",
+      "shape_id": "51_R1"
+    },
+    {
+      "route_id": "51T0001R1",
+      "service_id": "5176M",
+      "trip_id": "5176M25771R1",
+      "trip_headsign": "",
+      "wheelchair_accessible": "1",
+      "block_id": "5176M25771",
+      "shape_id": "51_R1"
+    },
+    {
+      "route_id": "51T0001R1",
+      "service_id": "5176M",
+      "trip_id": "5176M25773R1",
+      "trip_headsign": "",
+      "wheelchair_accessible": "1",
+      "block_id": "5176M25773",
+      "shape_id": "51_R1"
+    },
+    {
+      "route_id": "51T0001R1",
+      "service_id": "5176M",
+      "trip_id": "5176M25775R1",
+      "trip_headsign": "",
+      "wheelchair_accessible": "1",
+      "block_id": "5176M25775",
+      "shape_id": "51_R1"
+    },
+    {
+      "route_id": "51T0001R1",
+      "service_id": "5176M",
+      "trip_id": "5176M25777R1",
+      "trip_headsign": "",
+      "wheelchair_accessible": "1",
+      "block_id": "5176M25777",
+      "shape_id": "51_R1"
+    },
+    {
+      "route_id": "51T0001R1",
+      "service_id": "5176M",
+      "trip_id": "5176M25779R1",
+      "trip_headsign": "",
+      "wheelchair_accessible": "1",
+      "block_id": "5176M25779",
+      "shape_id": "51_R1"
+    },
+    {
+      "route_id": "51T0001R1",
+      "service_id": "5176M",
+      "trip_id": "5176M25781R1",
+      "trip_headsign": "",
+      "wheelchair_accessible": "1",
+      "block_id": "5176M25781",
+      "shape_id": "51_R1"
+    },
+    {
+      "route_id": "51T0001R1",
+      "service_id": "5176M",
+      "trip_id": "5176M25783R1",
+      "trip_headsign": "",
+      "wheelchair_accessible": "1",
+      "block_id": "5176M25783",
+      "shape_id": "51_R1"
+    },
+    {
+      "route_id": "51T0001R1",
+      "service_id": "5176M",
+      "trip_id": "5176M25785R1",
+      "trip_headsign": "",
+      "wheelchair_accessible": "1",
+      "block_id": "5176M25785",
+      "shape_id": "51_R1"
+    },
+    {
+      "route_id": "51T0001R1",
+      "service_id": "5176M",
+      "trip_id": "5176M25787R1",
+      "trip_headsign": "",
+      "wheelchair_accessible": "1",
+      "block_id": "5176M25787",
+      "shape_id": "51_R1"
+    },
+    {
+      "route_id": "51T0001R1",
+      "service_id": "5176M",
+      "trip_id": "5176M25789R1",
+      "trip_headsign": "",
+      "wheelchair_accessible": "1",
+      "block_id": "5176M25789",
+      "shape_id": "51_R1"
+    },
+    {
+      "route_id": "51T0001R1",
+      "service_id": "5176M",
+      "trip_id": "5176M25791R1",
+      "trip_headsign": "",
+      "wheelchair_accessible": "1",
+      "block_id": "5176M25791",
+      "shape_id": "51_R1"
+    },
+    {
+      "route_id": "51T0001R1",
+      "service_id": "5176M",
+      "trip_id": "5176M25793R1",
+      "trip_headsign": "",
+      "wheelchair_accessible": "1",
+      "block_id": "5176M25793",
+      "shape_id": "51_R1"
+    },
+    {
+      "route_id": "51T0001R1",
+      "service_id": "5176M",
+      "trip_id": "5176M25795R1",
+      "trip_headsign": "",
+      "wheelchair_accessible": "1",
+      "block_id": "5176M25795",
+      "shape_id": "51_R1"
     },
     {
       "route_id": "51T0002R1",
@@ -44306,45 +43991,864 @@
       "wheelchair_accessible": "1",
       "block_id": "5175L25788",
       "shape_id": "51_R1_INV"
+    },
+    {
+      "route_id": "51T0002R1",
+      "service_id": "5176M",
+      "trip_id": "5176M25600R1",
+      "trip_headsign": "",
+      "wheelchair_accessible": "1",
+      "block_id": "5176M25600",
+      "shape_id": "51_R1_INV"
+    },
+    {
+      "route_id": "51T0002R1",
+      "service_id": "5176M",
+      "trip_id": "5176M25602R1",
+      "trip_headsign": "",
+      "wheelchair_accessible": "1",
+      "block_id": "5176M25602",
+      "shape_id": "51_R1_INV"
+    },
+    {
+      "route_id": "51T0002R1",
+      "service_id": "5176M",
+      "trip_id": "5176M25604R1",
+      "trip_headsign": "",
+      "wheelchair_accessible": "1",
+      "block_id": "5176M25604",
+      "shape_id": "51_R1_INV"
+    },
+    {
+      "route_id": "51T0002R1",
+      "service_id": "5176M",
+      "trip_id": "5176M25606R1",
+      "trip_headsign": "",
+      "wheelchair_accessible": "1",
+      "block_id": "5176M25606",
+      "shape_id": "51_R1_INV"
+    },
+    {
+      "route_id": "51T0002R1",
+      "service_id": "5176M",
+      "trip_id": "5176M25608R1",
+      "trip_headsign": "",
+      "wheelchair_accessible": "1",
+      "block_id": "5176M25608",
+      "shape_id": "51_R1_INV"
+    },
+    {
+      "route_id": "51T0002R1",
+      "service_id": "5176M",
+      "trip_id": "5176M25610R1",
+      "trip_headsign": "",
+      "wheelchair_accessible": "1",
+      "block_id": "5176M25610",
+      "shape_id": "51_R1_INV"
+    },
+    {
+      "route_id": "51T0002R1",
+      "service_id": "5176M",
+      "trip_id": "5176M25612R1",
+      "trip_headsign": "",
+      "wheelchair_accessible": "1",
+      "block_id": "5176M25612",
+      "shape_id": "51_R1_INV"
+    },
+    {
+      "route_id": "51T0002R1",
+      "service_id": "5176M",
+      "trip_id": "5176M25614R1",
+      "trip_headsign": "",
+      "wheelchair_accessible": "1",
+      "block_id": "5176M25614",
+      "shape_id": "51_R1_INV"
+    },
+    {
+      "route_id": "51T0002R1",
+      "service_id": "5176M",
+      "trip_id": "5176M25616R1",
+      "trip_headsign": "",
+      "wheelchair_accessible": "1",
+      "block_id": "5176M25616",
+      "shape_id": "51_R1_INV"
+    },
+    {
+      "route_id": "51T0002R1",
+      "service_id": "5176M",
+      "trip_id": "5176M25618R1",
+      "trip_headsign": "",
+      "wheelchair_accessible": "1",
+      "block_id": "5176M25618",
+      "shape_id": "51_R1_INV"
+    },
+    {
+      "route_id": "51T0002R1",
+      "service_id": "5176M",
+      "trip_id": "5176M25620R1",
+      "trip_headsign": "",
+      "wheelchair_accessible": "1",
+      "block_id": "5176M25620",
+      "shape_id": "51_R1_INV"
+    },
+    {
+      "route_id": "51T0002R1",
+      "service_id": "5176M",
+      "trip_id": "5176M25622R1",
+      "trip_headsign": "",
+      "wheelchair_accessible": "1",
+      "block_id": "5176M25622",
+      "shape_id": "51_R1_INV"
+    },
+    {
+      "route_id": "51T0002R1",
+      "service_id": "5176M",
+      "trip_id": "5176M25624R1",
+      "trip_headsign": "",
+      "wheelchair_accessible": "1",
+      "block_id": "5176M25624",
+      "shape_id": "51_R1_INV"
+    },
+    {
+      "route_id": "51T0002R1",
+      "service_id": "5176M",
+      "trip_id": "5176M25626R1",
+      "trip_headsign": "",
+      "wheelchair_accessible": "1",
+      "block_id": "5176M25626",
+      "shape_id": "51_R1_INV"
+    },
+    {
+      "route_id": "51T0002R1",
+      "service_id": "5176M",
+      "trip_id": "5176M25628R1",
+      "trip_headsign": "",
+      "wheelchair_accessible": "1",
+      "block_id": "5176M25628",
+      "shape_id": "51_R1_INV"
+    },
+    {
+      "route_id": "51T0002R1",
+      "service_id": "5176M",
+      "trip_id": "5176M25630R1",
+      "trip_headsign": "",
+      "wheelchair_accessible": "1",
+      "block_id": "5176M25630",
+      "shape_id": "51_R1_INV"
+    },
+    {
+      "route_id": "51T0002R1",
+      "service_id": "5176M",
+      "trip_id": "5176M25632R1",
+      "trip_headsign": "",
+      "wheelchair_accessible": "1",
+      "block_id": "5176M25632",
+      "shape_id": "51_R1_INV"
+    },
+    {
+      "route_id": "51T0002R1",
+      "service_id": "5176M",
+      "trip_id": "5176M25634R1",
+      "trip_headsign": "",
+      "wheelchair_accessible": "1",
+      "block_id": "5176M25634",
+      "shape_id": "51_R1_INV"
+    },
+    {
+      "route_id": "51T0002R1",
+      "service_id": "5176M",
+      "trip_id": "5176M25636R1",
+      "trip_headsign": "",
+      "wheelchair_accessible": "1",
+      "block_id": "5176M25636",
+      "shape_id": "51_R1_INV"
+    },
+    {
+      "route_id": "51T0002R1",
+      "service_id": "5176M",
+      "trip_id": "5176M25638R1",
+      "trip_headsign": "",
+      "wheelchair_accessible": "1",
+      "block_id": "5176M25638",
+      "shape_id": "51_R1_INV"
+    },
+    {
+      "route_id": "51T0002R1",
+      "service_id": "5176M",
+      "trip_id": "5176M25640R1",
+      "trip_headsign": "",
+      "wheelchair_accessible": "1",
+      "block_id": "5176M25640",
+      "shape_id": "51_R1_INV"
+    },
+    {
+      "route_id": "51T0002R1",
+      "service_id": "5176M",
+      "trip_id": "5176M25642R1",
+      "trip_headsign": "",
+      "wheelchair_accessible": "1",
+      "block_id": "5176M25642",
+      "shape_id": "51_R1_INV"
+    },
+    {
+      "route_id": "51T0002R1",
+      "service_id": "5176M",
+      "trip_id": "5176M25644R1",
+      "trip_headsign": "",
+      "wheelchair_accessible": "1",
+      "block_id": "5176M25644",
+      "shape_id": "51_R1_INV"
+    },
+    {
+      "route_id": "51T0002R1",
+      "service_id": "5176M",
+      "trip_id": "5176M25646R1",
+      "trip_headsign": "",
+      "wheelchair_accessible": "1",
+      "block_id": "5176M25646",
+      "shape_id": "51_R1_INV"
+    },
+    {
+      "route_id": "51T0002R1",
+      "service_id": "5176M",
+      "trip_id": "5176M25648R1",
+      "trip_headsign": "",
+      "wheelchair_accessible": "1",
+      "block_id": "5176M25648",
+      "shape_id": "51_R1_INV"
+    },
+    {
+      "route_id": "51T0002R1",
+      "service_id": "5176M",
+      "trip_id": "5176M25650R1",
+      "trip_headsign": "",
+      "wheelchair_accessible": "1",
+      "block_id": "5176M25650",
+      "shape_id": "51_R1_INV"
+    },
+    {
+      "route_id": "51T0002R1",
+      "service_id": "5176M",
+      "trip_id": "5176M25652R1",
+      "trip_headsign": "",
+      "wheelchair_accessible": "1",
+      "block_id": "5176M25652",
+      "shape_id": "51_R1_INV"
+    },
+    {
+      "route_id": "51T0002R1",
+      "service_id": "5176M",
+      "trip_id": "5176M25654R1",
+      "trip_headsign": "",
+      "wheelchair_accessible": "1",
+      "block_id": "5176M25654",
+      "shape_id": "51_R1_INV"
+    },
+    {
+      "route_id": "51T0002R1",
+      "service_id": "5176M",
+      "trip_id": "5176M25656R1",
+      "trip_headsign": "",
+      "wheelchair_accessible": "1",
+      "block_id": "5176M25656",
+      "shape_id": "51_R1_INV"
+    },
+    {
+      "route_id": "51T0002R1",
+      "service_id": "5176M",
+      "trip_id": "5176M25658R1",
+      "trip_headsign": "",
+      "wheelchair_accessible": "1",
+      "block_id": "5176M25658",
+      "shape_id": "51_R1_INV"
+    },
+    {
+      "route_id": "51T0002R1",
+      "service_id": "5176M",
+      "trip_id": "5176M25660R1",
+      "trip_headsign": "",
+      "wheelchair_accessible": "1",
+      "block_id": "5176M25660",
+      "shape_id": "51_R1_INV"
+    },
+    {
+      "route_id": "51T0002R1",
+      "service_id": "5176M",
+      "trip_id": "5176M25662R1",
+      "trip_headsign": "",
+      "wheelchair_accessible": "1",
+      "block_id": "5176M25662",
+      "shape_id": "51_R1_INV"
+    },
+    {
+      "route_id": "51T0002R1",
+      "service_id": "5176M",
+      "trip_id": "5176M25664R1",
+      "trip_headsign": "",
+      "wheelchair_accessible": "1",
+      "block_id": "5176M25664",
+      "shape_id": "51_R1_INV"
+    },
+    {
+      "route_id": "51T0002R1",
+      "service_id": "5176M",
+      "trip_id": "5176M25666R1",
+      "trip_headsign": "",
+      "wheelchair_accessible": "1",
+      "block_id": "5176M25666",
+      "shape_id": "51_R1_INV"
+    },
+    {
+      "route_id": "51T0002R1",
+      "service_id": "5176M",
+      "trip_id": "5176M25668R1",
+      "trip_headsign": "",
+      "wheelchair_accessible": "1",
+      "block_id": "5176M25668",
+      "shape_id": "51_R1_INV"
+    },
+    {
+      "route_id": "51T0002R1",
+      "service_id": "5176M",
+      "trip_id": "5176M25670R1",
+      "trip_headsign": "",
+      "wheelchair_accessible": "1",
+      "block_id": "5176M25670",
+      "shape_id": "51_R1_INV"
+    },
+    {
+      "route_id": "51T0002R1",
+      "service_id": "5176M",
+      "trip_id": "5176M25672R1",
+      "trip_headsign": "",
+      "wheelchair_accessible": "1",
+      "block_id": "5176M25672",
+      "shape_id": "51_R1_INV"
+    },
+    {
+      "route_id": "51T0002R1",
+      "service_id": "5176M",
+      "trip_id": "5176M25674R1",
+      "trip_headsign": "",
+      "wheelchair_accessible": "1",
+      "block_id": "5176M25674",
+      "shape_id": "51_R1_INV"
+    },
+    {
+      "route_id": "51T0002R1",
+      "service_id": "5176M",
+      "trip_id": "5176M25676R1",
+      "trip_headsign": "",
+      "wheelchair_accessible": "1",
+      "block_id": "5176M25676",
+      "shape_id": "51_R1_INV"
+    },
+    {
+      "route_id": "51T0002R1",
+      "service_id": "5176M",
+      "trip_id": "5176M25678R1",
+      "trip_headsign": "",
+      "wheelchair_accessible": "1",
+      "block_id": "5176M25678",
+      "shape_id": "51_R1_INV"
+    },
+    {
+      "route_id": "51T0002R1",
+      "service_id": "5176M",
+      "trip_id": "5176M25680R1",
+      "trip_headsign": "",
+      "wheelchair_accessible": "1",
+      "block_id": "5176M25680",
+      "shape_id": "51_R1_INV"
+    },
+    {
+      "route_id": "51T0002R1",
+      "service_id": "5176M",
+      "trip_id": "5176M25682R1",
+      "trip_headsign": "",
+      "wheelchair_accessible": "1",
+      "block_id": "5176M25682",
+      "shape_id": "51_R1_INV"
+    },
+    {
+      "route_id": "51T0002R1",
+      "service_id": "5176M",
+      "trip_id": "5176M25684R1",
+      "trip_headsign": "",
+      "wheelchair_accessible": "1",
+      "block_id": "5176M25684",
+      "shape_id": "51_R1_INV"
+    },
+    {
+      "route_id": "51T0002R1",
+      "service_id": "5176M",
+      "trip_id": "5176M25686R1",
+      "trip_headsign": "",
+      "wheelchair_accessible": "1",
+      "block_id": "5176M25686",
+      "shape_id": "51_R1_INV"
+    },
+    {
+      "route_id": "51T0002R1",
+      "service_id": "5176M",
+      "trip_id": "5176M25688R1",
+      "trip_headsign": "",
+      "wheelchair_accessible": "1",
+      "block_id": "5176M25688",
+      "shape_id": "51_R1_INV"
+    },
+    {
+      "route_id": "51T0002R1",
+      "service_id": "5176M",
+      "trip_id": "5176M25690R1",
+      "trip_headsign": "",
+      "wheelchair_accessible": "1",
+      "block_id": "5176M25690",
+      "shape_id": "51_R1_INV"
+    },
+    {
+      "route_id": "51T0002R1",
+      "service_id": "5176M",
+      "trip_id": "5176M25692R1",
+      "trip_headsign": "",
+      "wheelchair_accessible": "1",
+      "block_id": "5176M25692",
+      "shape_id": "51_R1_INV"
+    },
+    {
+      "route_id": "51T0002R1",
+      "service_id": "5176M",
+      "trip_id": "5176M25694R1",
+      "trip_headsign": "",
+      "wheelchair_accessible": "1",
+      "block_id": "5176M25694",
+      "shape_id": "51_R1_INV"
+    },
+    {
+      "route_id": "51T0002R1",
+      "service_id": "5176M",
+      "trip_id": "5176M25696R1",
+      "trip_headsign": "",
+      "wheelchair_accessible": "1",
+      "block_id": "5176M25696",
+      "shape_id": "51_R1_INV"
+    },
+    {
+      "route_id": "51T0002R1",
+      "service_id": "5176M",
+      "trip_id": "5176M25698R1",
+      "trip_headsign": "",
+      "wheelchair_accessible": "1",
+      "block_id": "5176M25698",
+      "shape_id": "51_R1_INV"
+    },
+    {
+      "route_id": "51T0002R1",
+      "service_id": "5176M",
+      "trip_id": "5176M25700R1",
+      "trip_headsign": "",
+      "wheelchair_accessible": "1",
+      "block_id": "5176M25700",
+      "shape_id": "51_R1_INV"
+    },
+    {
+      "route_id": "51T0002R1",
+      "service_id": "5176M",
+      "trip_id": "5176M25702R1",
+      "trip_headsign": "",
+      "wheelchair_accessible": "1",
+      "block_id": "5176M25702",
+      "shape_id": "51_R1_INV"
+    },
+    {
+      "route_id": "51T0002R1",
+      "service_id": "5176M",
+      "trip_id": "5176M25704R1",
+      "trip_headsign": "",
+      "wheelchair_accessible": "1",
+      "block_id": "5176M25704",
+      "shape_id": "51_R1_INV"
+    },
+    {
+      "route_id": "51T0002R1",
+      "service_id": "5176M",
+      "trip_id": "5176M25706R1",
+      "trip_headsign": "",
+      "wheelchair_accessible": "1",
+      "block_id": "5176M25706",
+      "shape_id": "51_R1_INV"
+    },
+    {
+      "route_id": "51T0002R1",
+      "service_id": "5176M",
+      "trip_id": "5176M25708R1",
+      "trip_headsign": "",
+      "wheelchair_accessible": "1",
+      "block_id": "5176M25708",
+      "shape_id": "51_R1_INV"
+    },
+    {
+      "route_id": "51T0002R1",
+      "service_id": "5176M",
+      "trip_id": "5176M25710R1",
+      "trip_headsign": "",
+      "wheelchair_accessible": "1",
+      "block_id": "5176M25710",
+      "shape_id": "51_R1_INV"
+    },
+    {
+      "route_id": "51T0002R1",
+      "service_id": "5176M",
+      "trip_id": "5176M25712R1",
+      "trip_headsign": "",
+      "wheelchair_accessible": "1",
+      "block_id": "5176M25712",
+      "shape_id": "51_R1_INV"
+    },
+    {
+      "route_id": "51T0002R1",
+      "service_id": "5176M",
+      "trip_id": "5176M25714R1",
+      "trip_headsign": "",
+      "wheelchair_accessible": "1",
+      "block_id": "5176M25714",
+      "shape_id": "51_R1_INV"
+    },
+    {
+      "route_id": "51T0002R1",
+      "service_id": "5176M",
+      "trip_id": "5176M25716R1",
+      "trip_headsign": "",
+      "wheelchair_accessible": "1",
+      "block_id": "5176M25716",
+      "shape_id": "51_R1_INV"
+    },
+    {
+      "route_id": "51T0002R1",
+      "service_id": "5176M",
+      "trip_id": "5176M25718R1",
+      "trip_headsign": "",
+      "wheelchair_accessible": "1",
+      "block_id": "5176M25718",
+      "shape_id": "51_R1_INV"
+    },
+    {
+      "route_id": "51T0002R1",
+      "service_id": "5176M",
+      "trip_id": "5176M25720R1",
+      "trip_headsign": "",
+      "wheelchair_accessible": "1",
+      "block_id": "5176M25720",
+      "shape_id": "51_R1_INV"
+    },
+    {
+      "route_id": "51T0002R1",
+      "service_id": "5176M",
+      "trip_id": "5176M25722R1",
+      "trip_headsign": "",
+      "wheelchair_accessible": "1",
+      "block_id": "5176M25722",
+      "shape_id": "51_R1_INV"
+    },
+    {
+      "route_id": "51T0002R1",
+      "service_id": "5176M",
+      "trip_id": "5176M25724R1",
+      "trip_headsign": "",
+      "wheelchair_accessible": "1",
+      "block_id": "5176M25724",
+      "shape_id": "51_R1_INV"
+    },
+    {
+      "route_id": "51T0002R1",
+      "service_id": "5176M",
+      "trip_id": "5176M25726R1",
+      "trip_headsign": "",
+      "wheelchair_accessible": "1",
+      "block_id": "5176M25726",
+      "shape_id": "51_R1_INV"
+    },
+    {
+      "route_id": "51T0002R1",
+      "service_id": "5176M",
+      "trip_id": "5176M25728R1",
+      "trip_headsign": "",
+      "wheelchair_accessible": "1",
+      "block_id": "5176M25728",
+      "shape_id": "51_R1_INV"
+    },
+    {
+      "route_id": "51T0002R1",
+      "service_id": "5176M",
+      "trip_id": "5176M25730R1",
+      "trip_headsign": "",
+      "wheelchair_accessible": "1",
+      "block_id": "5176M25730",
+      "shape_id": "51_R1_INV"
+    },
+    {
+      "route_id": "51T0002R1",
+      "service_id": "5176M",
+      "trip_id": "5176M25732R1",
+      "trip_headsign": "",
+      "wheelchair_accessible": "1",
+      "block_id": "5176M25732",
+      "shape_id": "51_R1_INV"
+    },
+    {
+      "route_id": "51T0002R1",
+      "service_id": "5176M",
+      "trip_id": "5176M25734R1",
+      "trip_headsign": "",
+      "wheelchair_accessible": "1",
+      "block_id": "5176M25734",
+      "shape_id": "51_R1_INV"
+    },
+    {
+      "route_id": "51T0002R1",
+      "service_id": "5176M",
+      "trip_id": "5176M25736R1",
+      "trip_headsign": "",
+      "wheelchair_accessible": "1",
+      "block_id": "5176M25736",
+      "shape_id": "51_R1_INV"
+    },
+    {
+      "route_id": "51T0002R1",
+      "service_id": "5176M",
+      "trip_id": "5176M25738R1",
+      "trip_headsign": "",
+      "wheelchair_accessible": "1",
+      "block_id": "5176M25738",
+      "shape_id": "51_R1_INV"
+    },
+    {
+      "route_id": "51T0002R1",
+      "service_id": "5176M",
+      "trip_id": "5176M25740R1",
+      "trip_headsign": "",
+      "wheelchair_accessible": "1",
+      "block_id": "5176M25740",
+      "shape_id": "51_R1_INV"
+    },
+    {
+      "route_id": "51T0002R1",
+      "service_id": "5176M",
+      "trip_id": "5176M25742R1",
+      "trip_headsign": "",
+      "wheelchair_accessible": "1",
+      "block_id": "5176M25742",
+      "shape_id": "51_R1_INV"
+    },
+    {
+      "route_id": "51T0002R1",
+      "service_id": "5176M",
+      "trip_id": "5176M25744R1",
+      "trip_headsign": "",
+      "wheelchair_accessible": "1",
+      "block_id": "5176M25744",
+      "shape_id": "51_R1_INV"
+    },
+    {
+      "route_id": "51T0002R1",
+      "service_id": "5176M",
+      "trip_id": "5176M25746R1",
+      "trip_headsign": "",
+      "wheelchair_accessible": "1",
+      "block_id": "5176M25746",
+      "shape_id": "51_R1_INV"
+    },
+    {
+      "route_id": "51T0002R1",
+      "service_id": "5176M",
+      "trip_id": "5176M25748R1",
+      "trip_headsign": "",
+      "wheelchair_accessible": "1",
+      "block_id": "5176M25748",
+      "shape_id": "51_R1_INV"
+    },
+    {
+      "route_id": "51T0002R1",
+      "service_id": "5176M",
+      "trip_id": "5176M25750R1",
+      "trip_headsign": "",
+      "wheelchair_accessible": "1",
+      "block_id": "5176M25750",
+      "shape_id": "51_R1_INV"
+    },
+    {
+      "route_id": "51T0002R1",
+      "service_id": "5176M",
+      "trip_id": "5176M25752R1",
+      "trip_headsign": "",
+      "wheelchair_accessible": "1",
+      "block_id": "5176M25752",
+      "shape_id": "51_R1_INV"
+    },
+    {
+      "route_id": "51T0002R1",
+      "service_id": "5176M",
+      "trip_id": "5176M25754R1",
+      "trip_headsign": "",
+      "wheelchair_accessible": "1",
+      "block_id": "5176M25754",
+      "shape_id": "51_R1_INV"
+    },
+    {
+      "route_id": "51T0002R1",
+      "service_id": "5176M",
+      "trip_id": "5176M25756R1",
+      "trip_headsign": "",
+      "wheelchair_accessible": "1",
+      "block_id": "5176M25756",
+      "shape_id": "51_R1_INV"
+    },
+    {
+      "route_id": "51T0002R1",
+      "service_id": "5176M",
+      "trip_id": "5176M25758R1",
+      "trip_headsign": "",
+      "wheelchair_accessible": "1",
+      "block_id": "5176M25758",
+      "shape_id": "51_R1_INV"
+    },
+    {
+      "route_id": "51T0002R1",
+      "service_id": "5176M",
+      "trip_id": "5176M25760R1",
+      "trip_headsign": "",
+      "wheelchair_accessible": "1",
+      "block_id": "5176M25760",
+      "shape_id": "51_R1_INV"
+    },
+    {
+      "route_id": "51T0002R1",
+      "service_id": "5176M",
+      "trip_id": "5176M25762R1",
+      "trip_headsign": "",
+      "wheelchair_accessible": "1",
+      "block_id": "5176M25762",
+      "shape_id": "51_R1_INV"
+    },
+    {
+      "route_id": "51T0002R1",
+      "service_id": "5176M",
+      "trip_id": "5176M25764R1",
+      "trip_headsign": "",
+      "wheelchair_accessible": "1",
+      "block_id": "5176M25764",
+      "shape_id": "51_R1_INV"
+    },
+    {
+      "route_id": "51T0002R1",
+      "service_id": "5176M",
+      "trip_id": "5176M25766R1",
+      "trip_headsign": "",
+      "wheelchair_accessible": "1",
+      "block_id": "5176M25766",
+      "shape_id": "51_R1_INV"
+    },
+    {
+      "route_id": "51T0002R1",
+      "service_id": "5176M",
+      "trip_id": "5176M25768R1",
+      "trip_headsign": "",
+      "wheelchair_accessible": "1",
+      "block_id": "5176M25768",
+      "shape_id": "51_R1_INV"
+    },
+    {
+      "route_id": "51T0002R1",
+      "service_id": "5176M",
+      "trip_id": "5176M25770R1",
+      "trip_headsign": "",
+      "wheelchair_accessible": "1",
+      "block_id": "5176M25770",
+      "shape_id": "51_R1_INV"
+    },
+    {
+      "route_id": "51T0002R1",
+      "service_id": "5176M",
+      "trip_id": "5176M25772R1",
+      "trip_headsign": "",
+      "wheelchair_accessible": "1",
+      "block_id": "5176M25772",
+      "shape_id": "51_R1_INV"
+    },
+    {
+      "route_id": "51T0002R1",
+      "service_id": "5176M",
+      "trip_id": "5176M25774R1",
+      "trip_headsign": "",
+      "wheelchair_accessible": "1",
+      "block_id": "5176M25774",
+      "shape_id": "51_R1_INV"
+    },
+    {
+      "route_id": "51T0002R1",
+      "service_id": "5176M",
+      "trip_id": "5176M25776R1",
+      "trip_headsign": "",
+      "wheelchair_accessible": "1",
+      "block_id": "5176M25776",
+      "shape_id": "51_R1_INV"
+    },
+    {
+      "route_id": "51T0002R1",
+      "service_id": "5176M",
+      "trip_id": "5176M25778R1",
+      "trip_headsign": "",
+      "wheelchair_accessible": "1",
+      "block_id": "5176M25778",
+      "shape_id": "51_R1_INV"
+    },
+    {
+      "route_id": "51T0002R1",
+      "service_id": "5176M",
+      "trip_id": "5176M25780R1",
+      "trip_headsign": "",
+      "wheelchair_accessible": "1",
+      "block_id": "5176M25780",
+      "shape_id": "51_R1_INV"
+    },
+    {
+      "route_id": "51T0002R1",
+      "service_id": "5176M",
+      "trip_id": "5176M25782R1",
+      "trip_headsign": "",
+      "wheelchair_accessible": "1",
+      "block_id": "5176M25782",
+      "shape_id": "51_R1_INV"
+    },
+    {
+      "route_id": "51T0002R1",
+      "service_id": "5176M",
+      "trip_id": "5176M25784R1",
+      "trip_headsign": "",
+      "wheelchair_accessible": "1",
+      "block_id": "5176M25784",
+      "shape_id": "51_R1_INV"
+    },
+    {
+      "route_id": "51T0002R1",
+      "service_id": "5176M",
+      "trip_id": "5176M25786R1",
+      "trip_headsign": "",
+      "wheelchair_accessible": "1",
+      "block_id": "5176M25786",
+      "shape_id": "51_R1_INV"
+    },
+    {
+      "route_id": "51T0002R1",
+      "service_id": "5176M",
+      "trip_id": "5176M25788R1",
+      "trip_headsign": "",
+      "wheelchair_accessible": "1",
+      "block_id": "5176M25788",
+      "shape_id": "51_R1_INV"
     }
   ],
   "R11": [
-    {
-      "route_id": "51T0093R11",
-      "service_id": "5146D",
-      "trip_id": "5146D34564R11",
-      "trip_headsign": "",
-      "wheelchair_accessible": "2",
-      "block_id": "5146D34564",
-      "shape_id": "51_R11_INV"
-    },
-    {
-      "route_id": "51T0093R11",
-      "service_id": "5146D",
-      "trip_id": "5146D34568R11",
-      "trip_headsign": "",
-      "wheelchair_accessible": "2",
-      "block_id": "5146D34568",
-      "shape_id": "51_R11_INV"
-    },
-    {
-      "route_id": "51T0093R11",
-      "service_id": "5146D",
-      "trip_id": "5146D34572R11",
-      "trip_headsign": "",
-      "wheelchair_accessible": "2",
-      "block_id": "5146D34572",
-      "shape_id": "51_R11_INV"
-    },
-    {
-      "route_id": "51T0093R11",
-      "service_id": "5146D",
-      "trip_id": "5146D34588R11",
-      "trip_headsign": "",
-      "wheelchair_accessible": "2",
-      "block_id": "5146D34588",
-      "shape_id": "51_R11_INV"
-    },
     {
       "route_id": "51T0093R11",
       "service_id": "5147L",
@@ -49755,49 +50259,211 @@
       "shape_id": "51_R11_INV"
     },
     {
-      "route_id": "51T0094R11",
-      "service_id": "5146D",
-      "trip_id": "5146D15820R11",
+      "route_id": "51T0093R11",
+      "service_id": "5176M",
+      "trip_id": "5176M15770R11",
       "trip_headsign": "",
       "wheelchair_accessible": "2",
-      "block_id": "5146D15820",
-      "shape_id": "51_R11"
+      "block_id": "5176M15770",
+      "shape_id": "51_R11_INV"
     },
     {
-      "route_id": "51T0094R11",
-      "service_id": "5146D",
-      "trip_id": "5146D34577R11",
+      "route_id": "51T0093R11",
+      "service_id": "5176M",
+      "trip_id": "5176M15772R11",
       "trip_headsign": "",
       "wheelchair_accessible": "2",
-      "block_id": "5146D34577",
-      "shape_id": "51_R11"
+      "block_id": "5176M15772",
+      "shape_id": "51_R11_INV"
     },
     {
-      "route_id": "51T0094R11",
-      "service_id": "5146D",
-      "trip_id": "5146D34583R11",
+      "route_id": "51T0093R11",
+      "service_id": "5176M",
+      "trip_id": "5176M15774R11",
       "trip_headsign": "",
       "wheelchair_accessible": "2",
-      "block_id": "5146D34583",
-      "shape_id": "51_R11"
+      "block_id": "5176M15774",
+      "shape_id": "51_R11_INV"
     },
     {
-      "route_id": "51T0094R11",
-      "service_id": "5146D",
-      "trip_id": "5146D34593R11",
+      "route_id": "51T0093R11",
+      "service_id": "5176M",
+      "trip_id": "5176M15778R11",
       "trip_headsign": "",
       "wheelchair_accessible": "2",
-      "block_id": "5146D34593",
-      "shape_id": "51_R11"
+      "block_id": "5176M15778",
+      "shape_id": "51_R11_INV"
     },
     {
-      "route_id": "51T0094R11",
-      "service_id": "5146D",
-      "trip_id": "5146D34595R11",
+      "route_id": "51T0093R11",
+      "service_id": "5176M",
+      "trip_id": "5176M15780R11",
       "trip_headsign": "",
       "wheelchair_accessible": "2",
-      "block_id": "5146D34595",
-      "shape_id": "51_R11"
+      "block_id": "5176M15780",
+      "shape_id": "51_R11_INV"
+    },
+    {
+      "route_id": "51T0093R11",
+      "service_id": "5176M",
+      "trip_id": "5176M15782R11",
+      "trip_headsign": "",
+      "wheelchair_accessible": "2",
+      "block_id": "5176M15782",
+      "shape_id": "51_R11_INV"
+    },
+    {
+      "route_id": "51T0093R11",
+      "service_id": "5176M",
+      "trip_id": "5176M15784R11",
+      "trip_headsign": "",
+      "wheelchair_accessible": "2",
+      "block_id": "5176M15784",
+      "shape_id": "51_R11_INV"
+    },
+    {
+      "route_id": "51T0093R11",
+      "service_id": "5176M",
+      "trip_id": "5176M15786R11",
+      "trip_headsign": "",
+      "wheelchair_accessible": "2",
+      "block_id": "5176M15786",
+      "shape_id": "51_R11_INV"
+    },
+    {
+      "route_id": "51T0093R11",
+      "service_id": "5176M",
+      "trip_id": "5176M15788R11",
+      "trip_headsign": "",
+      "wheelchair_accessible": "2",
+      "block_id": "5176M15788",
+      "shape_id": "51_R11_INV"
+    },
+    {
+      "route_id": "51T0093R11",
+      "service_id": "5176M",
+      "trip_id": "5176M15850R11",
+      "trip_headsign": "",
+      "wheelchair_accessible": "2",
+      "block_id": "5176M15850",
+      "shape_id": "51_R11_INV"
+    },
+    {
+      "route_id": "51T0093R11",
+      "service_id": "5176M",
+      "trip_id": "5176M15852R11",
+      "trip_headsign": "",
+      "wheelchair_accessible": "2",
+      "block_id": "5176M15852",
+      "shape_id": "51_R11_INV"
+    },
+    {
+      "route_id": "51T0093R11",
+      "service_id": "5176M",
+      "trip_id": "5176M15854R11",
+      "trip_headsign": "",
+      "wheelchair_accessible": "2",
+      "block_id": "5176M15854",
+      "shape_id": "51_R11_INV"
+    },
+    {
+      "route_id": "51T0093R11",
+      "service_id": "5176M",
+      "trip_id": "5176M15856R11",
+      "trip_headsign": "",
+      "wheelchair_accessible": "2",
+      "block_id": "5176M15856",
+      "shape_id": "51_R11_INV"
+    },
+    {
+      "route_id": "51T0093R11",
+      "service_id": "5176M",
+      "trip_id": "5176M15860R11",
+      "trip_headsign": "",
+      "wheelchair_accessible": "2",
+      "block_id": "5176M15860",
+      "shape_id": "51_R11_INV"
+    },
+    {
+      "route_id": "51T0093R11",
+      "service_id": "5176M",
+      "trip_id": "5176M15862R11",
+      "trip_headsign": "",
+      "wheelchair_accessible": "2",
+      "block_id": "5176M15862",
+      "shape_id": "51_R11_INV"
+    },
+    {
+      "route_id": "51T0093R11",
+      "service_id": "5176M",
+      "trip_id": "5176M15864R11",
+      "trip_headsign": "",
+      "wheelchair_accessible": "2",
+      "block_id": "5176M15864",
+      "shape_id": "51_R11_INV"
+    },
+    {
+      "route_id": "51T0093R11",
+      "service_id": "5176M",
+      "trip_id": "5176M15866R11",
+      "trip_headsign": "",
+      "wheelchair_accessible": "2",
+      "block_id": "5176M15866",
+      "shape_id": "51_R11_INV"
+    },
+    {
+      "route_id": "51T0093R11",
+      "service_id": "5176M",
+      "trip_id": "5176M15868R11",
+      "trip_headsign": "",
+      "wheelchair_accessible": "2",
+      "block_id": "5176M15868",
+      "shape_id": "51_R11_INV"
+    },
+    {
+      "route_id": "51T0093R11",
+      "service_id": "5176M",
+      "trip_id": "5176M15870R11",
+      "trip_headsign": "",
+      "wheelchair_accessible": "2",
+      "block_id": "5176M15870",
+      "shape_id": "51_R11_INV"
+    },
+    {
+      "route_id": "51T0093R11",
+      "service_id": "5176M",
+      "trip_id": "5176M15874R11",
+      "trip_headsign": "",
+      "wheelchair_accessible": "2",
+      "block_id": "5176M15874",
+      "shape_id": "51_R11_INV"
+    },
+    {
+      "route_id": "51T0093R11",
+      "service_id": "5176M",
+      "trip_id": "5176M15876R11",
+      "trip_headsign": "",
+      "wheelchair_accessible": "2",
+      "block_id": "5176M15876",
+      "shape_id": "51_R11_INV"
+    },
+    {
+      "route_id": "51T0093R11",
+      "service_id": "5176M",
+      "trip_id": "5176M15882R11",
+      "trip_headsign": "",
+      "wheelchair_accessible": "2",
+      "block_id": "5176M15882",
+      "shape_id": "51_R11_INV"
+    },
+    {
+      "route_id": "51T0093R11",
+      "service_id": "5176M",
+      "trip_id": "5176M15886R11",
+      "trip_headsign": "",
+      "wheelchair_accessible": "2",
+      "block_id": "5176M15886",
+      "shape_id": "51_R11_INV"
     },
     {
       "route_id": "51T0094R11",
@@ -55092,12 +55758,210 @@
       "shape_id": "51_R11"
     },
     {
-      "route_id": "51T0119R11",
-      "service_id": "5146D",
-      "trip_id": "5146D34575R11",
+      "route_id": "51T0094R11",
+      "service_id": "5176M",
+      "trip_id": "5176M15700R11",
       "trip_headsign": "",
       "wheelchair_accessible": "2",
-      "block_id": "5146D34575",
+      "block_id": "5176M15700",
+      "shape_id": "51_R11"
+    },
+    {
+      "route_id": "51T0094R11",
+      "service_id": "5176M",
+      "trip_id": "5176M15702R11",
+      "trip_headsign": "",
+      "wheelchair_accessible": "2",
+      "block_id": "5176M15702",
+      "shape_id": "51_R11"
+    },
+    {
+      "route_id": "51T0094R11",
+      "service_id": "5176M",
+      "trip_id": "5176M15720R11",
+      "trip_headsign": "",
+      "wheelchair_accessible": "2",
+      "block_id": "5176M15720",
+      "shape_id": "51_R11"
+    },
+    {
+      "route_id": "51T0094R11",
+      "service_id": "5176M",
+      "trip_id": "5176M15722R11",
+      "trip_headsign": "",
+      "wheelchair_accessible": "2",
+      "block_id": "5176M15722",
+      "shape_id": "51_R11"
+    },
+    {
+      "route_id": "51T0094R11",
+      "service_id": "5176M",
+      "trip_id": "5176M15724R11",
+      "trip_headsign": "",
+      "wheelchair_accessible": "2",
+      "block_id": "5176M15724",
+      "shape_id": "51_R11"
+    },
+    {
+      "route_id": "51T0094R11",
+      "service_id": "5176M",
+      "trip_id": "5176M15726R11",
+      "trip_headsign": "",
+      "wheelchair_accessible": "2",
+      "block_id": "5176M15726",
+      "shape_id": "51_R11"
+    },
+    {
+      "route_id": "51T0094R11",
+      "service_id": "5176M",
+      "trip_id": "5176M15728R11",
+      "trip_headsign": "",
+      "wheelchair_accessible": "2",
+      "block_id": "5176M15728",
+      "shape_id": "51_R11"
+    },
+    {
+      "route_id": "51T0094R11",
+      "service_id": "5176M",
+      "trip_id": "5176M15732R11",
+      "trip_headsign": "",
+      "wheelchair_accessible": "2",
+      "block_id": "5176M15732",
+      "shape_id": "51_R11"
+    },
+    {
+      "route_id": "51T0094R11",
+      "service_id": "5176M",
+      "trip_id": "5176M15734R11",
+      "trip_headsign": "",
+      "wheelchair_accessible": "2",
+      "block_id": "5176M15734",
+      "shape_id": "51_R11"
+    },
+    {
+      "route_id": "51T0094R11",
+      "service_id": "5176M",
+      "trip_id": "5176M15738R11",
+      "trip_headsign": "",
+      "wheelchair_accessible": "2",
+      "block_id": "5176M15738",
+      "shape_id": "51_R11"
+    },
+    {
+      "route_id": "51T0094R11",
+      "service_id": "5176M",
+      "trip_id": "5176M15802R11",
+      "trip_headsign": "",
+      "wheelchair_accessible": "2",
+      "block_id": "5176M15802",
+      "shape_id": "51_R11"
+    },
+    {
+      "route_id": "51T0094R11",
+      "service_id": "5176M",
+      "trip_id": "5176M15806R11",
+      "trip_headsign": "",
+      "wheelchair_accessible": "2",
+      "block_id": "5176M15806",
+      "shape_id": "51_R11"
+    },
+    {
+      "route_id": "51T0094R11",
+      "service_id": "5176M",
+      "trip_id": "5176M15808R11",
+      "trip_headsign": "",
+      "wheelchair_accessible": "2",
+      "block_id": "5176M15808",
+      "shape_id": "51_R11"
+    },
+    {
+      "route_id": "51T0094R11",
+      "service_id": "5176M",
+      "trip_id": "5176M15812R11",
+      "trip_headsign": "",
+      "wheelchair_accessible": "2",
+      "block_id": "5176M15812",
+      "shape_id": "51_R11"
+    },
+    {
+      "route_id": "51T0094R11",
+      "service_id": "5176M",
+      "trip_id": "5176M15816R11",
+      "trip_headsign": "",
+      "wheelchair_accessible": "2",
+      "block_id": "5176M15816",
+      "shape_id": "51_R11"
+    },
+    {
+      "route_id": "51T0094R11",
+      "service_id": "5176M",
+      "trip_id": "5176M15818R11",
+      "trip_headsign": "",
+      "wheelchair_accessible": "2",
+      "block_id": "5176M15818",
+      "shape_id": "51_R11"
+    },
+    {
+      "route_id": "51T0094R11",
+      "service_id": "5176M",
+      "trip_id": "5176M15820R11",
+      "trip_headsign": "",
+      "wheelchair_accessible": "2",
+      "block_id": "5176M15820",
+      "shape_id": "51_R11"
+    },
+    {
+      "route_id": "51T0094R11",
+      "service_id": "5176M",
+      "trip_id": "5176M15900R11",
+      "trip_headsign": "",
+      "wheelchair_accessible": "2",
+      "block_id": "5176M15900",
+      "shape_id": "51_R11"
+    },
+    {
+      "route_id": "51T0094R11",
+      "service_id": "5176M",
+      "trip_id": "5176M15904R11",
+      "trip_headsign": "",
+      "wheelchair_accessible": "2",
+      "block_id": "5176M15904",
+      "shape_id": "51_R11"
+    },
+    {
+      "route_id": "51T0094R11",
+      "service_id": "5176M",
+      "trip_id": "5176M15908R11",
+      "trip_headsign": "",
+      "wheelchair_accessible": "2",
+      "block_id": "5176M15908",
+      "shape_id": "51_R11"
+    },
+    {
+      "route_id": "51T0094R11",
+      "service_id": "5176M",
+      "trip_id": "5176M15912R11",
+      "trip_headsign": "",
+      "wheelchair_accessible": "2",
+      "block_id": "5176M15912",
+      "shape_id": "51_R11"
+    },
+    {
+      "route_id": "51T0094R11",
+      "service_id": "5176M",
+      "trip_id": "5176M15916R11",
+      "trip_headsign": "",
+      "wheelchair_accessible": "2",
+      "block_id": "5176M15916",
+      "shape_id": "51_R11"
+    },
+    {
+      "route_id": "51T0094R11",
+      "service_id": "5176M",
+      "trip_id": "5176M15918R11",
+      "trip_headsign": "",
+      "wheelchair_accessible": "2",
+      "block_id": "5176M15918",
       "shape_id": "51_R11"
     },
     {
@@ -55108,15 +55972,6 @@
       "wheelchair_accessible": "2",
       "block_id": "5147L34575",
       "shape_id": "51_R11"
-    },
-    {
-      "route_id": "51T0120R11",
-      "service_id": "5146D",
-      "trip_id": "5146D34582R11",
-      "trip_headsign": "",
-      "wheelchair_accessible": "2",
-      "block_id": "5146D34582",
-      "shape_id": "51_R11_INV"
     },
     {
       "route_id": "51T0120R11",
@@ -57029,6 +57884,114 @@
       "shape_id": "51_RG1"
     },
     {
+      "route_id": "51T0111RG1",
+      "service_id": "5176M",
+      "trip_id": "5176M15252RG1",
+      "trip_headsign": "",
+      "wheelchair_accessible": "2",
+      "block_id": "5176M15252",
+      "shape_id": "51_RG1"
+    },
+    {
+      "route_id": "51T0111RG1",
+      "service_id": "5176M",
+      "trip_id": "5176M15253RG1",
+      "trip_headsign": "",
+      "wheelchair_accessible": "2",
+      "block_id": "5176M15253",
+      "shape_id": "51_RG1"
+    },
+    {
+      "route_id": "51T0111RG1",
+      "service_id": "5176M",
+      "trip_id": "5176M15255RG1",
+      "trip_headsign": "",
+      "wheelchair_accessible": "2",
+      "block_id": "5176M15255",
+      "shape_id": "51_RG1"
+    },
+    {
+      "route_id": "51T0111RG1",
+      "service_id": "5176M",
+      "trip_id": "5176M15256RG1",
+      "trip_headsign": "",
+      "wheelchair_accessible": "2",
+      "block_id": "5176M15256",
+      "shape_id": "51_RG1"
+    },
+    {
+      "route_id": "51T0111RG1",
+      "service_id": "5176M",
+      "trip_id": "5176M15257RG1",
+      "trip_headsign": "",
+      "wheelchair_accessible": "2",
+      "block_id": "5176M15257",
+      "shape_id": "51_RG1"
+    },
+    {
+      "route_id": "51T0111RG1",
+      "service_id": "5176M",
+      "trip_id": "5176M15259RG1",
+      "trip_headsign": "",
+      "wheelchair_accessible": "2",
+      "block_id": "5176M15259",
+      "shape_id": "51_RG1"
+    },
+    {
+      "route_id": "51T0111RG1",
+      "service_id": "5176M",
+      "trip_id": "5176M15260RG1",
+      "trip_headsign": "",
+      "wheelchair_accessible": "2",
+      "block_id": "5176M15260",
+      "shape_id": "51_RG1"
+    },
+    {
+      "route_id": "51T0111RG1",
+      "service_id": "5176M",
+      "trip_id": "5176M15261RG1",
+      "trip_headsign": "",
+      "wheelchair_accessible": "2",
+      "block_id": "5176M15261",
+      "shape_id": "51_RG1"
+    },
+    {
+      "route_id": "51T0111RG1",
+      "service_id": "5176M",
+      "trip_id": "5176M15263RG1",
+      "trip_headsign": "",
+      "wheelchair_accessible": "2",
+      "block_id": "5176M15263",
+      "shape_id": "51_RG1"
+    },
+    {
+      "route_id": "51T0111RG1",
+      "service_id": "5176M",
+      "trip_id": "5176M15264RG1",
+      "trip_headsign": "",
+      "wheelchair_accessible": "2",
+      "block_id": "5176M15264",
+      "shape_id": "51_RG1"
+    },
+    {
+      "route_id": "51T0111RG1",
+      "service_id": "5176M",
+      "trip_id": "5176M15265RG1",
+      "trip_headsign": "",
+      "wheelchair_accessible": "2",
+      "block_id": "5176M15265",
+      "shape_id": "51_RG1"
+    },
+    {
+      "route_id": "51T0111RG1",
+      "service_id": "5176M",
+      "trip_id": "5176M15267RG1",
+      "trip_headsign": "",
+      "wheelchair_accessible": "2",
+      "block_id": "5176M15267",
+      "shape_id": "51_RG1"
+    },
+    {
       "route_id": "51T0112RG1",
       "service_id": "5147L",
       "trip_id": "5147L15250RG1",
@@ -57890,6 +58853,51 @@
       "trip_headsign": "",
       "wheelchair_accessible": "2",
       "block_id": "5175L15262",
+      "shape_id": "51_RG1_INV"
+    },
+    {
+      "route_id": "51T0112RG1",
+      "service_id": "5176M",
+      "trip_id": "5176M15250RG1",
+      "trip_headsign": "",
+      "wheelchair_accessible": "2",
+      "block_id": "5176M15250",
+      "shape_id": "51_RG1_INV"
+    },
+    {
+      "route_id": "51T0112RG1",
+      "service_id": "5176M",
+      "trip_id": "5176M15251RG1",
+      "trip_headsign": "",
+      "wheelchair_accessible": "2",
+      "block_id": "5176M15251",
+      "shape_id": "51_RG1_INV"
+    },
+    {
+      "route_id": "51T0112RG1",
+      "service_id": "5176M",
+      "trip_id": "5176M15254RG1",
+      "trip_headsign": "",
+      "wheelchair_accessible": "2",
+      "block_id": "5176M15254",
+      "shape_id": "51_RG1_INV"
+    },
+    {
+      "route_id": "51T0112RG1",
+      "service_id": "5176M",
+      "trip_id": "5176M15258RG1",
+      "trip_headsign": "",
+      "wheelchair_accessible": "2",
+      "block_id": "5176M15258",
+      "shape_id": "51_RG1_INV"
+    },
+    {
+      "route_id": "51T0112RG1",
+      "service_id": "5176M",
+      "trip_id": "5176M15262RG1",
+      "trip_headsign": "",
+      "wheelchair_accessible": "2",
+      "block_id": "5176M15262",
       "shape_id": "51_RG1_INV"
     }
   ]
